@@ -23,7 +23,7 @@ They were made while producing real science and engineering reels, so most rules
 | [`map-documentary`](skills/map-documentary) | Method for long history films told with maps | Method only, no engine |
 | [`growth`](skills/growth) | Judges topic, first 3 seconds, upload and results | Checklists |
 
-**Where to start:** `god3-2-1` to direct and check, `engine2` to build. The older versions are kept because some people prefer a smaller one.
+**Where to start:** `god3-2-1` to direct and check, `engine2` to build. The older versions are kept for anyone who wants a smaller one.
 
 ## Install
 
