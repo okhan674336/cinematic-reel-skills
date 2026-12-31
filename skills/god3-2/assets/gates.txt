@@ -1,0 +1,36 @@
+# Gates of a reel. gate | check | what must be true | kind of proof | may be left out when
+# kind: plan = realism.csv, all 48 techniques answered. scenes plan / scenes proof = scenes.csv through scene.py check. beings plan / beings proof = beings.csv through being.py check. sheet = realism.csv, everything proved (real.py check). text = written in words. file = a picture that exists and was looked at. credits = "price 778 left 2726". never = cannot be left out.
+topic | search demand | at least three topics compared with the same tool, country and period; numbers written | text | he names the topic himself
+topic | crowding | YouTube searched in Hindi and Hinglish for this topic; how many fresh 3D Shorts are there | text | never
+topic | not made before | used_ideas.csv, memory and the live channel list were read | text | never
+topic | not measured | what could not be measured is written and told to him | text | never
+script | names | every name, short form and foreign word is listed with the words that explain it at first hearing | text | never
+script | sources opened | for each main fact: full page read, or only a search summary | text | never
+voice | 48 planned | each of his 48 techniques has shot and setting, or a true reason why not, in the order of guide 24 section 6 | plan | never
+voice | scenes planned | every scene has its world, method, departments, effects, 8 library keywords, laws, contacts and moving values; no time without a plan | scenes plan | never
+voice | beings planned | each living being has its 16 lines: skeleton, muscle, joints, cover, face, hands, balance, movement, touch, light, weather, inside | beings plan | no living being in any scene
+voice | credits | price and credits left in the very account that will be used | credits | never
+voice | licence | plan name, commercial use yes or no, credit line for the post; told to him | text | never
+voice | his yes | his own words, for this account and this price | text | never
+preview | 48 proved | real.py check shows no STOP: his 48 techniques and the library, each looked at in the picture | sheet | never
+preview | scenes proved | every scene was looked at against its card; the weakest was repaired last | scenes proof | never
+preview | beings proved | each being beside a real photo and film of its own kind | beings proof | no living being in any scene
+preview | world numbers | for the main events: world, sum from nature.py --on, and the frame count that agrees | text | never
+preview | five sizes | for each scene one true thing at micro, detail, part, whole and world; the weakest scene named with its level of guide 28 | text | never
+preview | first second | strip of 0, 0.5, 1, 2, 3 s looked at with the nine points of guide 26 | file | never
+preview | shine | crop of each main surface beside a real photo; a highlight and a mirrored sky or room are seen | file | nothing in the film is glossy, metal or glass
+preview | ground shadow | the shadow of each main thing is seen on the ground, on the right side for the light | file | nothing stands on or passes near a surface
+preview | touch point | shadow meets the thing at the moment of contact | file | nothing touches or lands
+preview | spinning parts | twelve neighbouring frames from every shot with a wheel, blade or gear: same softness in all | file | nothing spins
+preview | moments | the lowest number of moments in any frame where something spins, from a list of all frames | text | nothing spins
+preview | effects seen | each main effect drawn on and off at the same moment; the difference is visible and helps | file | never
+preview | close-ups | brightness of each close-up measured; hands and tools can be read on a phone | text | no close-up
+post | his yes | his own words, with each platform and public or scheduled | text | never
+post | he watched | he has seen and heard the whole final file | text | never
+post | cover saved | the cover was seen in the form after it finished saving, on each platform, before Post was pressed | text | never
+post | label and money | AI label on where the form has it; boost and playlist off | text | never
+live | opened | each post opened as a viewer sees it; links written | text | never
+live | cover | the cover was seen on the live post or profile grid of each platform | text | never
+live | instagram | the reel is in the Instagram profile grid, not only "shared" from Facebook | text | not posted to Instagram
+live | label | the AI label was seen on each live post, or added afterwards | text | never
+live | stories | the reel shared to the stories he asked for, and seen there | text | he did not ask for stories

@@ -1,0 +1,25 @@
+start,end,job,question,tension,new_thing,move,speed_in,speed_out,eye_in,eye_out,transition_out,sound,tactic,sign
+0.0,1.7,hook,open main,6,cooker weight jumps; steam roars at us,lead,hot,hot,0.5 0.42,0.5 0.40,carried cut,real whistle already running,something comes at me,
+1.7,3.0,hook,,7,the whistle is not a cooking signal,dollyzoom,hot,slow,0.5 0.40,0.5 0.40,question drop,silence 0.4,broken expectation,yes
+3.0,4.6,enter,open inside,5,through the steam hole into the cooker,dive,hot,hot,0.5 0.45,0.5 0.50,down the hole,outside choked; inside opens,open question,
+4.6,6.6,meet,,4,I am one drop; floor of steel below me,ride,hot,hot,0.5 0.50,0.5 0.55,carried cut,bubbles near the ear,you too,
+6.6,8.6,meet,,4,the flame seen through the metal,through a surface,hot,hot,0.5 0.55,0.48 0.50,through the wall,gas flame hiss,signal,
+8.6,10.6,build,,5,bubble grows on the hot floor,macro crawl,hot,hot,0.48 0.50,0.5 0.48,action cut,first single pops,cause then effect,
+10.6,12.4,build,open why120,5,open pot: water stops at 100,parallax slide,slow,hot,0.5 0.48,0.5 0.48,round the pillar,calm boil,known ruler,
+12.4,14.4,build,,6,closed pot: number passes 100,locked hold,slow,slow,0.5 0.48,0.5 0.48,eye cut,ticks that speed up,nearly there,
+14.4,16.4,guess,,6,A more flame or B closed lid?,top down,hot,stop,0.5 0.50,0.5 0.50,eye cut,ticks then silence 0.3,make them guess,
+16.4,18.2,guess,,5,more flame: only more steam; still 100,snap orbit,hot,hot,0.5 0.50,0.5 0.46,whip to target,promising tone dies,wrong answer first,
+18.2,20.4,answer1,close inside,6,steam trapped; molecules push back,thread the gap,hot,hot,0.5 0.46,0.5 0.46,carried cut,crowd of small hits,cause then effect,
+20.4,22.4,answer1,close why120,7,about 120 degrees,spiral rise,hot,hot,0.5 0.46,0.5 0.44,skin to skin,pressure tone climbs,one bright thing,
+22.4,24.4,build,open limit,6,dal softens faster: same grain; two pots,watching hand,slow,hot,0.5 0.44,0.5 0.46,action cut,near kitchen sound,test it,
+24.4,26.2,build,,7,but the push does not stop,creep,slow,hot,0.5 0.46,0.5 0.40,carried cut,low drone,stakes,
+26.2,28.2,build,,7,all of it presses on one small hole,dive,hot,hot,0.5 0.40,0.5 0.36,through a gap,hiss becomes narrow,nested questions,
+28.2,30.4,build,,8,one weight holds the whole kitchen safe,rise from under,hot,hot,0.5 0.36,0.5 0.40,eye cut,metal rattle,scale wonder,
+30.4,32.4,peak,,8,push against weight: two bars meet,orbit,hot,hot,0.5 0.40,0.5 0.40,action cut,note climbs,nearly there,
+32.4,35.2,peak,,9,time stops: the weight hangs one hair above the hole,bullet freeze,hot,hot,0.5 0.40,0.5 0.40,freeze and fly,silence 0.5,peak and end,yes
+35.2,37.0,answer,close main,10,the whistle: extra pressure leaves,ride,hot,hot,0.5 0.40,0.5 0.34,pull to the sky,real whistle at full,relief,
+37.0,39.4,rest,,5,steam falls back as small drops,crane up,hot,slow,0.5 0.34,0.5 0.45,eye cut,one drip,change and rest,
+39.4,41.4,proof,close limit open count,5,if the hole is blocked the spare plug opens,focus pull,slow,hot,0.5 0.45,0.5 0.45,carried cut,small click,stakes,
+41.4,43.6,proof,,6,so what does counting whistles measure?,pull reveal,hot,hot,0.5 0.45,0.5 0.44,ring to ring,kitchen returns,one idea twice,
+43.6,45.6,proof,,6,time at high heat; not the food itself,locked hold,slow,slow,0.5 0.44,0.5 0.44,eye cut,music stops for the line,the one line,
+45.6,47.4,loop,close count,7,weight begins to tremble again,push in,slow,hot,0.5 0.44,0.5 0.42,fly home,rattle grows into frame zero,own sign,yes

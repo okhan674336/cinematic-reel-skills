@@ -1,0 +1,3 @@
+# Code from the train reel, to read and learn from
+- `trees.js`: 62,000 birches, saplings, bushes and grass. Grown in 3D near the camera, pictures of the same plants far away, long soft shadows. three.js r160. It needs helpers of its own film (`at`, `near`, `ground`, `n2`, `SUND` and others), so it does not run alone. Take the method: guide 32, section 8.
+- `hand_grip.py`: closes a MakeHuman hand (CC0) round an upright grip by calculation and prints every gap and joint angle. Needs numpy, scipy and the MakeHuman files `base.obj`, `default.mhskel`, `default_weights.mhw`; put their folder into the setting `MAKEHUMAN`. `hand_grip.py .016` (one seat of the grip, 16 mm behind the knuckles) takes about a minute; without a number it tries three seats. Guide 32, section 9.

@@ -1,0 +1,100 @@
+# How the approved 3D reels were set. name | setting | use it for | where it lives
+# Context for god3.1. Newest wishes win: contrast in the middle, open shadows (guide 18), travelling camera and designed transitions (guides 19, 20).
+# The files named here belong to the separate engine2 skill; read them there, never change them from here.
+@ project | Finished reels that engine2 can start from
+lift | real people, photo materials, strong contrast, several full places, music made in code | any new reel; this is the look the user approved | engine2: assets/example-lift, references/8-realistic-look-hands.md
+raptor | standing machine, pipes, fluids, fire inside and frost outside, cutaways | rocket engines, pumps, boilers, process machines | engine2: assets/example-raptor
+jet | spinning parts, breakage, vibration, aircraft, test stand | turbines, fans, failure tests | engine2: assets/example-jet
+carrier | real ship and aircraft matched to photos, open sea in daylight, deck action, machine room cutaway; built on the lift engine; finished after his review on 25 December with real sky, haze, ocean and motion blur | real vehicles, ships, defence and aviation subjects | god3: guides 17 (sections 15, 16) and 18
+submarine | something large built in a hall, working people, cinema light, sea and deep water | shipyards, tunnels, bridges, assembly | engine2: assets/example-submarine
+@ look | Numbers from look.py, 0 to 255
+approved contrast | indoors: spread 45 or more, darkest 5% between 15 and 25, lightest 5% over 150; outdoors in daylight: darkest 5% between 15 and 85, lightest 5% under 226 (his newer wish, 25 December: a little lower, never black) | every shot | engine2: references/8-realistic-look-hands.md
+approved brightness | indoors average 60 to 115, outdoors in daylight 80 to 160; the lift reel was 78 with contrast 48 | every shot | engine2: references/8-realistic-look-hands.md
+no glare | under 0.6% of the picture above 250 | every shot | engine2: references/8-realistic-look-hands.md
+full scenery | at least eight kinds of things in each place, no empty background from any camera | every place | engine2: references/8-realistic-look-hands.md
+@ light | Values for the state of a shot
+warm key, dark fill | S.li={key:.5,rim:.2} one warm key from one side, weak cool rim | lift project, single shot change | engine2: references/8-realistic-look-hands.md
+old hall | S.ex 1.1-1.2, S.env .40 | period interior, workshop | engine2: assets/example-lift/scenes.js
+bright mall | S.ex 1.1-1.2, S.env .72 | modern interior | engine2: assets/example-lift/scenes.js
+tall windows | "cinema": true, S.gob 0-1 window pattern, S.key direction, S.vol .36 haze | submarine project, factory halls | engine2: references/7-people-light-lens.md
+hazy opening | S.vol .55 | first shot of a hall | engine2: references/7-people-light-lens.md
+person close-up light | S.kl=[2.6,1.5,4] main, edge, fill | faces and hands in the submarine project | engine2: references/7-people-light-lens.md
+normal film lights | S.kl=[1,1,1] | most shots in the submarine project | engine2: references/7-people-light-lens.md
+lit room | U.uRm=1, U.uA1 about .3,.3,.3 from above, U.uA0 about .09,.09,.1 from below | rooms in jet and raptor projects | engine2: references/2-model-camera-labels.md
+visible lamp | emissiveIntensity .4 to 1; small cabin ceiling under half of a street lamp | lift project | engine2: references/8-realistic-look-hands.md
+soft glass | roughness .30, never .10 | glass that shows a white ball of light | engine2: references/8-realistic-look-hands.md
+sea from above | S.ex up to 1.75 with a low sun | top views of water | engine2: references/7-people-light-lens.md
+@ lens | Blur, sharpness, angle, shake
+detail lens | field of view 30 to 38 | parts and hands | engine2: references/2-model-camera-labels.md
+wide lens | field of view 42 to 46 | whole machine, hall | engine2: references/2-model-camera-labels.md
+normal blur | S.ap .012 | most shots | engine2: references/7-people-light-lens.md
+opening blur | S.ap .02 | wide opening | engine2: references/7-people-light-lens.md
+close blur | S.ap .03 | close shot | engine2: references/7-people-light-lens.md
+focus pull | move S.foc in metres during the shot | lead the eye from person to part | engine2: references/7-people-light-lens.md
+hand-held breath | S.hand, fades out at both ends | life without shake | engine2: references/7-people-light-lens.md
+shake | S.shake .5 to 2; blast peaks at 3 and fades at once: 3*Math.exp(-s*2.2) | impact | engine2: references/2-model-camera-labels.md
+stop by real numbers | distance = speed x time - half x braking x time squared; 66.7 m/s and 24.7 m/s2 stop in 90 m | landing, braking, any true motion | god: guide 17, section 15
+smooth move | ez(k) on every camera path | all moves | engine2: references/2-model-camera-labels.md
+@ shots | Rhythm and order
+shot count | 23 to 29 shots of 1.5 to 3 s; up to 40 short ones in the lift style | 55 to 59 s reel | engine2: references/2-model-camera-labels.md
+view order | proof, pull back for size, beauty of the part, low tracking, inside cutaway, side-by-side, event in slow motion, result, machine at work, back to first frame | machine story | engine2: references/2-model-camera-labels.md
+cut timing | cut .04 to .1 s before the word | every cut | engine2: references/2-model-camera-labels.md
+perfect loop | last shot plays the first camera backwards in time; repeats wrapped as ((x%1)+1)%1 | last shot | engine2: references/2-model-camera-labels.md
+opening | already in the middle of the action at frame 0, one big subject, new view by 2 to 3 s | first shot | growth skill, gate 2
+@ story | Words and beats
+script size | 125 to 150 words, ten lines, 55 to 59 s | machine reel | engine2: references/1-topic-research-script.md
+ten beats | impossible sight, meet it with size, demand, how it works x3, danger, rule, answer, loop | machine reel | engine2: references/1-topic-research-script.md
+hook | under twelve words, provable by the first frame | first line | engine2: references/1-topic-research-script.md
+@ people | Real human models, recorded movement
+stand and breathe | clip m_idle_breathe_01 or f_idle_neutral_01, look() at something | background and listeners | engine2: references/8-realistic-look-hands.md
+talk and present | m_gestic_talk_excited_01, m_gestic_presentation_right_01 | explainers in scene | engine2: references/8-realistic-look-hands.md
+react | m_cheer_01, m_claphands_01, f_gestic_listen_excited_01, f_idle_nervous_01 | crowd at the event | engine2: references/8-realistic-look-hands.md
+walk | m_walk_neutral_01, f_walk_neutral_01, m_run_neutral_01 | passers-by, speed matched to steps | engine2: references/8-realistic-look-hands.md
+work | m_work_mid with hold() on a real tool | technicians | engine2: references/8-realistic-look-hands.md
+order in a frame | at, setClip, pose, turnW, look, hold last | every person | engine2: references/8-realistic-look-hands.md
+hold a tool | P.hold(side, point, dir, pole, r, roll); two hands 12 to 40 cm apart | every tool | engine2: references/8-realistic-look-hands.md
+grip limits | wrist gap under 1.2 cm, bend under 65 degrees, handle over 17 cm from head, arm inside body under 2 cm | gripcheck, bodycheck, standcheck | engine2: references/8-realistic-look-hands.md
+@ material | Three maps each: colour, bumps, dirt-roughness-metal
+oak and planks | mat('oak',{d:1.4}) d = metres one tile covers | wood | engine2: references/8-realistic-look-hands.md
+painted iron | prep_mats.py, chips down to rust | columns, old machines | engine2: assets/example-lift/prep_mats.py
+oily steel | prep_mats.py | rails, shafts | engine2: assets/example-lift/prep_mats.py
+board-marked concrete | prep_mats.py | shafts, foundations | engine2: assets/example-lift/prep_mats.py
+hemp and wire rope | prep_mats.py, twisted | lifting, ships | engine2: assets/example-lift/prep_mats.py
+carbon weave, brushed steel, hot metal, frost | shader materials | jet and raptor projects | engine2: references/2-model-camera-labels.md
+hero part colour | one part in orange, noted in sources | the part the eye must follow | engine2: references/2-model-camera-labels.md
+fluid colours | blue oxygen, green methane, yellow hot gas, same all film | flows | engine2: references/2-model-camera-labels.md
+@ action | Ready events in the examples
+blade release | rel(s, angle) | jet | engine2: references/2-model-camera-labels.md
+case bulge, whirl, quake, flash | S.bg, S.wob, S.quake, S.boom | jet | engine2: references/2-model-camera-labels.md
+blurred spinning disc | S.blur | real speed fans | engine2: references/2-model-camera-labels.md
+cutaway | S.cut moving plane, cut faces in clear colours, dark studio | inside views | engine2: references/2-model-camera-labels.md
+fire, frost, gas, smoke | S.fire, S.frost, S.gas, S.smoke | raptor and jet | engine2: assets/example-raptor/film.js
+welding | a:'weld' or 'kneel', S.arc strength | submarine | engine2: references/7-people-light-lens.md
+@ text | Fixed heights on 1080 x 1920
+brand and honest note | y 240 to 280 | YOUR BRAND left, note right | engine2: references/2-model-camera-labels.md
+captions | y 290 to 490, 66 px, hero words 84 px, yellow #FFD714, each word on its own time | all reels | engine2: assets/kit/text.js
+subject | y 500 to 1330, down to 1500 with no big number | picture | engine2: references/2-model-camera-labels.md
+big number | y 1330 to 1520: big, tag, bars, clock, pull, two | one at a time | engine2: references/2-model-camera-labels.md
+empty zone | below y 1540 | app buttons | engine2: references/2-model-camera-labels.md
+racing bars | two bars, one filling and one emptying, same clock | "not enough time" ideas | god: guide 17, section 15
+honest notes | Simplified illustration; Slow motion; Size scale mein nahi; Lachak badhakar dikhayi hai | when true | engine2: references/2-model-camera-labels.md
+@ voice | One take only
+voice | ElevenLabs, Aaditya K, Hindi storytelling, eleven_v4, one generation, about 740 to 760 credits | every reel, after his yes to the cost | engine2: references/3-voice-music-effects.md
+tempo | 1.06 times faster, never above 1.09, same pitch | fit to 55 to 59 s | engine2: references/3-voice-music-effects.md
+@ sound | Music, effects, mix
+code score | spic, pad, brass, taiko, anvil, bell, swell, hit, pulse, spread | quick original music, no download | engine2: assets/example-submarine/music.py
+orchestra score | free recordings, 1 GB, Mars or Mountain King from old scores | jet and raptor style | engine2: references/3-voice-music-effects.md
+engine effects | whine, roar, air, flow, hiss, thump, bang, clang, rattle, boom, cut, crack, tick, whoosh | engines | engine2: assets/example-jet/sfx.py
+workshop effects | weld, clang, motor, groan, ping, bed, hall_, hiss, boom | factories, sea | engine2: assets/example-submarine/sfx.py
+mix | -14 LUFS, true peak at or under -1 dB, voice about 10 dB above the rest | final | engine2: references/3-voice-music-effects.md
+duck a word | "duck": [["hook.11", -6]] in short.json | one unclear word | engine2: references/3-voice-music-effects.md
+@ colour | How colour was done before
+film grade in the submarine reel | "cinema": true, gr 1: cool shadows, warm light, inside the film | halls and workshops | engine2: references/7-people-light-lens.md
+MRI moods | teal, violet, blue, red, amber, fire, ice, green neon pairs, one mood per shot | rooms with people, older engine skill | engine: references/7-people-and-film-look.md
+new reel grade | signature look, strength .55 | from now on, see guide 16 | god: references/film/16-colour-grading-reels.md
+@ export | Files
+reel | 1080 x 1920, 30 fps, H.264, AAC 48 kHz, 55 to 59 s | master | engine2: references/4-render-cover-deliver.md
+draft | asm.py 540 960 4 | work pictures | engine2: references/4-render-cover-deliver.md
+final | asm.py 1080 1920 4, render.py 540 until ALL DONE, finish.py | full render | engine2: references/4-render-cover-deliver.md
+cover | cover.py SECONDS "WHITE LINE," "YELLOW LINE?"; check cover_small and cover_grid | cover | engine2: references/4-render-cover-deliver.md
+subtitles | srt.py NAME.hi_IN.srt | Hindi subtitles | engine2: references/4-render-cover-deliver.md

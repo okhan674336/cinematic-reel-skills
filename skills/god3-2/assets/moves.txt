@@ -1,0 +1,44 @@
+# Camera moves. name | feeling | how it goes | speed curve (assets/kit/camera.js) | use it for | danger
+@ closer | Going towards. The mind reads: this matters.
+dive | pulled in, cannot look away | from very far to very near in one line; each second shrinks the distance by the same share | dive() with E.carry or E.swell | big object to its tiny cause; the main "kyun" moment | running through a surface with no thickness; show a cut wall
+push in | a thought becomes clear | slow, straight, one subject | glide() with E.swell | the key sentence, a face, a proof | used on every shot it says nothing; at most a quarter of the shots
+crash zoom | shock, comedy | lens and camera jump in within 6 to 10 frames, then hold | glide() with E.snap, plus hit() | a wrong answer, a sudden fault | twice in one reel is already much
+dollyzoom | the ground shifts under us | subject keeps its size, background stretches | dollyzoom() | the question, or the moment danger is understood | once in a reel
+macro crawl | wonder at the small | skims a few millimetres above a surface | thread() low over the surface, wide lens | material, crack, thread, frost | texture must be true at that size
+creep | something is wrong | so slow it is felt before it is seen | glide() with E.carry, tiny distance | before the reveal, with low sound | under 1.5 s nobody notices it
+@ away | Leaving, or finding out how large it is.
+pull reveal | it is much bigger than I thought | starts on a detail, the whole appears around it | dive() reversed, or glide() with E.in_hot | scale shock, end of a chapter | start on something readable
+powers of ten | awe, our place in it | steady shrinking through sizes: hand, machine, city, Earth | dive() reversed, one scene per size with an object that covers the change | scale stories | each step needs its own known object
+crane up | relief, overview | rises and tips down | glide() with E.in_hot | after a hard peak, map of the place | empty tops of buildings
+drop back | he is alone against this | camera leaves fast, subject stays small | glide() with E.out_hot | failure, distance | clean floor and horizon
+@ around | Holding an idea and turning it over.
+orbit | weight, importance | circle with the subject in one place of the picture | orbit() with E.carry | hero object, comparison of two sides | flat background shows no movement; put near things in front
+spiral rise | growing power | circle, rise and close in together | orbit() with r2 and h2 | assembly, power-up, answer coming | too long; 1.5 to 3 s
+bullet freeze | time stops, I may look | world freezes, camera rushes, hangs, rushes | freeze() with E.breath, scene clock held | the exact moment of contact, break or spark | hold everything: smoke, sparks, cloth
+snap orbit | look from the other side, now | quarter turn in 11 to 16 frames, then rest | orbit() with E.snap | two answers, front against back | needs motion blur
+@ with | We travel with someone or something.
+chase | effort, speed | behind or beside, a little late, gets left and catches up | chase() | vehicles, water, falling parts, a person at work | without the delay it looks glued
+lead | they come at me | camera runs ahead, looks back | chase() with offset in front | a wave, a train, an approaching danger | leave space in front
+ride | I am the thing | camera sits on the moving part or IS the electron, drop or flame | thread() along its real path | processes, flow, "main ek paani ki boond hoon" | sickness: keep one steady thing in view
+thread the gap | thrill, skill | flies through gears, pipes, scaffolds, a keyhole | thread() with lean | going inside a machine | never through solid things unless it is a labelled cutaway
+follow the cause | I understand the chain | moves only when the cause moves: push, rod, wheel, light | thread() with stops at each joint | mechanism in one shot | too many joints; five at most
+hand over | one thing gives the story to the next | follow A until it touches B, then follow B | thread() plus ramp() | chain reactions, history to today | the touch must be seen and heard
+@ across | Comparing and passing.
+parallax slide | depth, place | sideways with something very near the lens | glide() with E.carry | every wide shot; the simplest cure for a flat scene | near object must be dark and soft
+whip | energy, two things at once | thrown from one subject to the next in 11 to 16 frames | whip() | question to answer, claim to proof | more than 25% of the cuts tires people
+section slide | I see inside | camera travels along while the cutting plane opens the thing | glide() with a moving clip plane | cutaways | hard-cut faces need real thickness and material
+rail of time | years pass in a line | sideways past the same object in different years | glide() plus changing light | history | same frame position every time
+@ up and down | Height is power.
+drop | stomach falls | straight down with the thing | glide() with quadratic fall, then hit() | gravity, lifts, dams | end on a hard stop
+rise from under | it towers over me | from the ground up, wide lens | glide() with E.in_hot | first sight of something huge | show a person for scale
+top down | order, plan, fate | straight above, slow turn | orbit() with high h, small r | paths, choices, maps, race of two things | loses height information
+tilt reveal | what is up there? | eyes climb | glide() with same p, two looks | towers, rockets, ceilings | one per reel
+@ hidden | The view is earned.
+reveal past object | a secret is shown | something near slides away | reveal() | first view of the hero, start of a chapter | the near thing must belong there
+through a surface | crossing a border | skin, water, wall, screen: outside, then inside | dive() with a cut plane, sound change at the border | outside to inside | mark as cutaway
+focus pull | look here instead | camera still, sharpness travels | glide() with E.carry and changing focus | near cause, far result | needs depth in the frame
+mirror find | wait, what is that? | the thing is first seen in a reflection | glide() on a wet or polished surface | mystery opening | must read in one second
+@ still | Silence for the eye.
+locked hold | confidence, dread, respect | no movement; the thing moves | hand() at 0.3 or nothing | after a fast part; the biggest number; a sad fact | one second can carry everything; five are empty
+watching hand | someone is really there | tiny human sway | hand() at 1 | people, workshops, near danger | too much looks like a fault
+hit | it landed | one knock that dies in half a second | hit() | contact, stamp, door, answer | only with a real cause and a sound

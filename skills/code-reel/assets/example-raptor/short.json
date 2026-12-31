@@ -1,0 +1,53 @@
+{
+ "ids": [
+  "hook",
+  "meet",
+  "thirst",
+  "pumps",
+  "burners",
+  "full",
+  "melt",
+  "wall",
+  "answer",
+  "loop"
+ ],
+ "lines": [
+  "Andar TEEN HAZAAR degree ki aag... phir bahar BARF kyun?",
+  "Yeh hai Raptor THREE, Starship ka engine. Vazan sirf DEDH TON, par dhakka DHAI SAU TON.",
+  "Iske liye har second lagbhag SAAT SAU KILO eendhan aur oxygen chahiye.",
+  "Ise kheenchte hain do PUMP. Ek mein liquid OXYGEN, doosre mein liquid METHANE. Dono minus DEDH SAU degree se bhi thande.",
+  "Par in pumpon ko ghumata KAUN hai? Do chhote BURNER, jinki gas TURBINE ghumati hai.",
+  "Asli KAMAAL? Woh gas bahar nahi phenki jaati. SAARI ki saari main CHAMBER mein jaakar phir jalti hai.",
+  "Par STEEL toh dedh hazaar degree par hi PIGHAL jaata hai. Phir yeh kyun NAHI pighalta?",
+  "Raaz DEEWAR ke andar hai. Isme baareek NAALIYAN hain. Thandi METHANE pehle inme daudti hai, GARMI sokhti hai, aur phir jalne jaati hai.",
+  "Yaani jo EENDHAN jalna hai, wahi engine ko pighalne se BACHATA hai.",
+  "Isiliye bahar BARF jamti hai, jabki..."
+ ],
+ "devanagari": [
+  "अंदर तीन हज़ार डिग्री की आग… फिर बाहर बर्फ़ क्यों?",
+  "यह है रैप्टर थ्री, स्टारशिप का इंजन। वज़न सिर्फ़ डेढ़ टन, पर धक्का ढाई सौ टन।",
+  "इसके लिए हर सेकंड लगभग सात सौ किलो ईंधन और ऑक्सीजन चाहिए।",
+  "इसे खींचते हैं दो पंप। एक में लिक्विड ऑक्सीजन, दूसरे में लिक्विड मीथेन। दोनों माइनस डेढ़ सौ डिग्री से भी ठंडे।",
+  "पर इन पंपों को घुमाता कौन है? दो छोटे बर्नर, जिनकी गैस टर्बाइन घुमाती है।",
+  "असली कमाल? वह गैस बाहर नहीं फेंकी जाती। सारी की सारी मेन चैंबर में जाकर फिर जलती है।",
+  "पर स्टील तो डेढ़ हज़ार डिग्री पर ही पिघल जाता है। फिर यह क्यों नहीं पिघलता?",
+  "राज़ दीवार के अंदर है। इसमें बारीक नालियाँ हैं। ठंडी मीथेन पहले इनमें दौड़ती है, गर्मी सोखती है, और फिर जलने जाती है।",
+  "यानी जो ईंधन जलना है, वही इंजन को पिघलने से बचाता है।",
+  "इसीलिए बाहर बर्फ़ जमती है, जबकि…"
+ ],
+ "hero": [
+  "BARF",
+  "DEDH",
+  "TON",
+  "DHAI",
+  "SAU",
+  "TEEN",
+  "HAZAAR",
+  "SAAT",
+  "KILO",
+  "NAALIYAN",
+  "BACHATA",
+  "KAMAAL",
+  "PIGHAL"
+ ]
+}

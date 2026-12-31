@@ -1,0 +1,3 @@
+/* the small rocket that rides on the progress line. Text layout lives in kit/text.js */
+const NOTE=()=>S.simp||(S.inside?'Simplified illustration':null);
+function icon(rx,t){X.save();X.translate(rx,1905);X.rotate(Math.PI/2);X.fillStyle='#fff';X.beginPath();X.moveTo(-9,-17);X.quadraticCurveTo(9,-14,9,0);X.lineTo(9,0);X.quadraticCurveTo(9,14,-9,17);X.lineTo(-4,0);X.closePath();X.restore();X.beginPath();X.fillStyle='#fff';X.moveTo(rx+15,1897);X.quadraticCurveTo(rx+2,1886,rx-14,1888);X.lineTo(rx-14,1906);X.quadraticCurveTo(rx+2,1908,rx+15,1897);X.fill();X.fillStyle='#ff8a2a';X.beginPath();X.moveTo(rx-15,1891);X.lineTo(rx-28-4*Math.sin(t*40),1897);X.lineTo(rx-15,1903);X.fill()}

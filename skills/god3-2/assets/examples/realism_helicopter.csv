@@ -1,0 +1,69 @@
+part,name,status,shot,how_or_details,proof,reason_if_no,hint
+S,scene,,,outdoor sky mountain snow aircraft metal glass people engine,,,scene words; change them here if the film changes
+T,PBR materials,use,all,"MeshStandardMaterial with measured base colours for paint, steel, rubber, cloth",test 0-10 s,,"ALWAYS. MeshStandardMaterial or MeshPhysicalMaterial, metal or not metal, true base colour"
+T,Roughness map,use,all,"own maps for paint, metal, burnt steel, dark metal, cloth, rubber",test 0-10 s,,ALWAYS. roughnessMap on every near surface
+T,Normal map,use,all,"scratches, folds, rivets, rock",test 0.5 s and 3.7 s,,"ALWAYS. normalMap, normalScale 0.4 to 1"
+T,Procedural textures,use,all,six maps made in prep.py; land colours mixed by slope and height,test 6-10 s,,"ALWAYS. RL.weather(mat,{dirt,rust,streak,scale}) or patch() with NOISE"
+T,Photoscanned assets,use,valley and pilots,"CC0 rock, grass and snow scans; Rocketbox pilots (MIT)",test 3.7 s and 7.4 s,,"ALWAYS. scanned materials and models with a free licence, checked for scale and light baked in"
+T,Displacement mapping,use,valley,2048 x 2048 height map from erosion maths moves the land mesh,test 7.4 s,,look: is it anywhere in this film? displacementMap or moved points on a dense mesh
+T,Parallax occlusion mapping,use,37-44 s,"gravel at the landing place: the view ray walks 28 steps down between the stones, with shadow",full-size stills 37-44 s,,"look: is it anywhere in this film? RL.pom({map,normalMap,height,depth,repeat,light})"
+T,Clearcoat flake shader,use,"close shots, 0-44 s","fine flakes under the lacquer of the red and white helicopters, visible only from near","full-size stills close shots, 0-44 s",,"look: is it anywhere in this film? RL.flakePaint({color,flake})"
+T,Subsurface scattering,use,pilot face,warm light inside skin in the skin code,look2 view 0,,"FITS THIS SCENE. RL.skin(mat,{color,thin,light}) or the project's own skin code"
+T,Leaf translucency,use,36-42 s,sunlight through poplar leaves and pond sedge,full-size stills 36-42 s,,"look: is it anywhere in this film? RL.leaf({map,light,wind})"
+T,Alpha mask,use,cabin,"painted shell is cut from the glass shape by a mask, same mask in its shadow",test 0.5 s,,"look: is it anywhere in this film? alphaTest 0.5, same mask in the shadow"
+T,Alpha-cut foliage,use,36-44 s,"poplars, willows and sedge from cut-out leaf pictures",full-size stills 36-44 s,,look: is it anywhere in this film? RL.leafTex() + RL.leaf() + RL.cross()
+T,Bevel + Subdivision,use,helicopter,"rounded boxes, 48-sided engine and gearbox",test 2.2 s,,"ALWAYS. RoundedBoxGeometry, lathe with small steps, enough segments"
+T,Instancing,use,landing,"stones, grass tufts and rivets repeated from single shapes",preview 36-44 s,,look: is it anywhere in this film? InstancedMesh
+T,Instanced foliage,use,landing,"about 15,000 dry tufts, bent outward by the rotor wind",preview 36-44 s,,"look: is it anywhere in this film? RL.foliage({geometry,material,count,at})"
+T,World dressing,use,valley,"ridges, snow, scree, gravel river, gullies, cumulus, haze, second helicopter",test 7.4 s,,ALWAYS. list at least eight kinds of things for each place from the library
+T,Procedural architecture,use,36-42 s,"Ladakhi farmhouse from a few numbers: leaning walls, frames, lintels, red band, brushwood",full-size stills 36-42 s,,"look: is it anywhere in this film? RL.facade({bays,storeys,lit})"
+T,Interior mapping,use,37-41 s,rooms behind the flat farmhouse windows,full-size stills 37-41 s,,"look: is it anywhere in this film? RL.interior({room,lit,night})"
+T,Signed distance fields,use,37-44 s,"shore of the pool: depth, wet edge, gravel and plants follow one distance field",full-size stills 37-44 s,,"look: is it anywhere in this film? RL.sdf({balls,join,env})"
+T,Key light,use,all,"one sun, 33 degrees high, front right",test 0.5 s,,"ALWAYS. one strong light with a reason, from the far side of the face or thing"
+T,Global illumination,use,all,"sky as environment light, warm bounce from rock",test 0.5 s,,ALWAYS. environment light + hemisphere + soft coloured fill near large bright surfaces; path tracer for stills
+T,Emissive lighting,use,cockpit,red engine warning lamp blinks,test 2-5 s,,FITS THIS SCENE. emissive surface **and** a real light of the same colour beside it
+T,Emissive material,use,cockpit,warning lamp above 1.0,test 2-5 s,,FITS THIS SCENE. emissive colour above 1 before tone mapping
+T,Volumetric lights,use,3-4.6 s; 9-10 s; 36-41 s,"26 steps through cabin air and landing dust, lit only where the sun reaches",full-size stills 3-4.6 s; 9-10 s; 36-41 s,,"look: is it anywhere in this film? soft cone with noise, fades with distance, stops at things"
+T,God rays,use,3-4.6 s; 36-41 s,"shafts in cabin air and dust cut by the real frame, through the shadow picture",full-size stills 3-4.6 s; 36-41 s,,"FITS THIS SCENE. RL.rays() in compose(), Sun behind something"
+T,Caustics,use,38-44 s,moving light net on the pool bed along the sun direction,full-size stills 38-44 s,,"FITS THIS SCENE. RL.caustics(mat,{level,light})"
+T,Bioluminescence,no,,,,bright daylight; nothing in this scene glows by itself,"look: is it anywhere in this film? RL.glow({count,at,touch}) lights where touched"
+T,Soft shadows,use,all,"soft shadow map 3072, snapped to its pixels",test 0-10 s,,ALWAYS. RL.softShadows(size) or many light samples
+T,Ambient occlusion,use,all,"screen AO to 44 m, baked openness for the land",test 0-10 s,,"ALWAYS. screen AO that fades with distance (14 to 44 m), aoMap for scans"
+T,Cascaded shadow maps,use,all,"two shadow pictures: a fine one follows the helicopter, a wide one covers house and trees; mountains baked",36-44 s,,"FITS THIS SCENE. CSM from three/addons, 3 or 4 steps; or a shadow box that follows the camera"
+T,Dynamic reflections,use,glass and paint,sky reflected in bubble and steel,test 0.5 s,,"ALWAYS. cube camera near the hero part, mirror for flat things, environment for the rest"
+T,Planar reflection,use,37-44 s,"helicopter, sky and house mirrored in the pool from a second camera",full-size stills 37-44 s,,"FITS THIS SCENE. RL.water().mirror(R,scene,camera)"
+T,Glass transmission,use,cabin,"thin plastic bubble: clear in the middle, darker and brighter at the edge",test 0.5 s,,"FITS THIS SCENE. RL.glass({thick,tint,ior})"
+T,Animated normals,use,37-44 s,moving water skin,full-size stills 37-44 s,,"look: is it anywhere in this film? RL.water(), two layers at different speeds"
+T,Ripple simulation,use,37-44 s,"chop pushed outward by the rotor wind, rings from falling drops; dies as the blades slow",full-size stills 37-44 s,,"look: is it anywhere in this film? RL.water({drops:[[x,z,second,power]]})"
+T,Flow maps + mist,use,37-41 s,water skin slides along the outflow; fine spray over the pool,full-size stills 37-41 s,,"look: is it anywhere in this film? flow in RL.water(), mist with RL.volume() or RL.dust()"
+T,Atmospheric scattering,use,all,Rayleigh and haze scattering sky; every point fades to the bare air behind it,test 7.4 s,,"FITS THIS SCENE. sky from real scattering, each point fades to the bare air behind it"
+T,Volumetric fog,use,valley,"height haze, thicker near the valley floor",test 7.4 s,,FITS THIS SCENE. RL.volume({kind:'fog'}) in compose()
+T,Volumetric clouds,use,sky,ray-marched cumulus baked at 23 pixels per degree,test 0.5 s,,FITS THIS SCENE. RL.volume({kind:'cloud'}) or the project's baked sky
+T,Volumetric smoke,use,39-41 s,chimney smoke marched step by step,full-size stills 39-41 s,,FITS THIS SCENE. RL.volume({kind:'smoke'}) in compose()
+T,Particle system,use,landing,thin dust blown outward near the ground,preview 35-40 s,,"ALWAYS. RL.dust({count,box,speed,size})"
+T,Heat haze distortion,use,21-23 s; 39-44 s,"air above the exhaust, which is still hot after the engine stops",full-size stills 21-23 s; 39-44 s,,"FITS THIS SCENE. RL.heat() in compose(), only above the hot thing"
+T,Per-object motion blur,use,rotors and camera,blade smear by shutter angle; up to 9 moments per frame for fast camera,test 2.6 s and 4.9 s,,ALWAYS. average several moments with machine **and** camera moving
+T,Depth of field,use,lever close-up,soft seat and floor around the sharp hand and lever,preview 3-4.6 s; 8.9-10 s; 34.6-36 s,,"ALWAYS. focus on what matters, blur grows with distance"
+T,Filmic tone mapping,use,all,one ACES-like curve at the end,test 0-10 s,,"ALWAYS. ACES or similar once, at the very end"
+T,Bloom + Color Grading,use,all,bloom only from bright glints; grade by guide 16,test 0-10 s,,ALWAYS. bloom only from above 1.0; grade by guide 16
+T,Emissive + bloom,use,cockpit,lamp glows a little,test 2-5 s,,"FITS THIS SCENE. emissive over 1, small bloom, real light beside it"
+T,Cinematic finish,use,all,"fine grain, light vignette, small sharpening",test 0-10 s,,"ALWAYS. after grading: fine grain, light vignette, slight lens softness"
+L,light,use,all,direct sun; open sky; broken cloud; three-quarter light,test 0-10 s,,01-general.md: Sky state: clear sky; thin cloud; broken cloud; overcast / Natural: direct sun; open sky; overcast sky; moonlight
+L,shadow,use,cockpit,cast shadow; contact shadow; blue outdoor shadow; visible detail in shadow,look2 view 0,,01-general.md: Colour: blue outdoor shadow; warm bounce inside shadow; tinted shadow through coloured glass; never pure black / By position: form shadow; core shadow; cast shadow; contact shadow
+L,surface response,use,helicopter,satin; brushed metal streaks; specular reflection,test 3.7 s,,01-general.md: Clear: transparent; refraction; index of refraction; absorption tint / Direction grain: brushed metal streaks; hair band highlight; satin sheen; vinyl record fan
+L,shape,use,helicopter,true scale; correct ratio; rounded corner; edge catches light,compare_side.jpg 0.7% average error,,01-general.md: Proportion: true scale; correct ratio; believable mass; wall thickness / Edges: bevelled edge; chamfer; rounded corner; fillet
+L,surface texture,use,helicopter,base colour; roughness; normal; ambient occlusion,test 2.2 s,,01-general.md: Smooth: polished; glass-smooth; sleek; silky / Core PBR: base colour; albedo; metallic; roughness
+L,colour,use,valley,vermilion; tan; distance turns blue; sky tint on top faces,test 7.4 s,,01-general.md: Influence: colour bleeding from neighbour; sky tint on top faces; ground tint on lower faces; wet darker than dry / Blue: navy; indigo; cobalt; ultramarine
+L,imperfection and age,use,helicopter,dust on top faces; polished touch points; worn handle; smudges,test 2.2 s and 3.7 s,,01-general.md: Metal: rust bloom; rust streak; patina; verdigris / Contact: fingerprints; smudges; palm grease; polished touch points
+L,physics and motion,use,fall,gravity; inertia; settling; momentum,test 0-10 s,,01-general.md: Rig: handheld; tripod; dolly; crane / Weight: gravity; inertia; momentum; friction
+L,air and surroundings,use,valley,atmospheric perspective; haze; contrast drops with distance; colour cools with distance; mountain,test 7.4 s,,01-general.md: Natural: desert; forest; mountain; riverbank / Atmosphere: atmospheric perspective; haze; contrast drops with distance; colour cools with distance
+L,camera,use,all,fly-through; push in; deep focus; low angle; high angle,test 0-5 s,,01-general.md: Focal length: 14 mm ultra wide; 24 mm wide; 35 mm; 50 mm normal / Depth of field: shallow focus; deep focus; bokeh; focus falloff
+L,contact,use,lever,palm wraps; thumb locks; tool angle follows force; cushion dips,"grip error 0 mm, test 3.3-4.2 s",,02-contact.md: Hand on metal: pads flatten; breath-like print fades; cold skin whitens; reflection of fingers / Snow: crisp wall; packed base; blue shadow in print; loose crumbs ahead
+L,stage of age,use,helicopter,full gloss; road dust; fine scratches; dull with light rust haze,test 0.5 s,,03-stages.md: Steel: bright with oil film; dull with light rust haze; orange patches; layered scale / Copper: pink bright; brown; dark brown with green in joints; full green coat
+L,material,use,helicopter,sky reflected by day; dirt in corners; slight waviness,test 2.2 s,,04-material.md: Mechanical: mirror polish; brushed; satin; bead blasted / Look: sky reflected by day; room visible at night; slight pane warp; dirt in corners
+L,place,use,valley,snowline; scree fan; thin clear air; sharp shadow,test 7.4 s,,07-place.md: Look: snowline; scree fan; moraine; crevasse / Look: oil-dark floor; yellow floor lines; overhead crane; metal chips
+L,thing,use,helicopter,blur disc in flight; rotor hub links; bubble window glare,compare_side.jpg,,09-thing.md: Surface: sky and ground reflected in body; metallic flake; orange peel; glass tint / Parts: rivet rows; panel lines; static wicks; pitot tube
+L,sky and weather,use,sky,cotton heaps; flat grey base; crisp bright top,test 0.5 s,,06-sky.md: Winds: breeze; gust; squall; loo / Match: sky decides shadow softness; sky colour appears in shadows; reflections show the same sky; clouds move one way
+L,sign and text,use,captions,correct spelling; one font per sign; even baseline; right language for the region,test 6-8 s,,10-signs.md: Letters: correct spelling; one font per sign; even baseline; follows the surface shape / Place: right language for the region; sensible size for reading distance; fixed by screws paint or tape
+L,person,use,pilot,helmet; pilot; tension folds; compression folds; elbow point,look2 view 0,,11-person.md: Look: lens edge shift of face outline; green coating glare; nose pad marks; frame shadow / Accessories: ring pressing skin; watch strap mark; glasses refraction; glasses shadow on cheek
+L,event and effect,use,landing,dust; grit; puff,preview 35-40 s,,13-effects.md: Look: shimmer; glowing metal colour steps; blistered paint; char / Glass: spider cracks from hit point; sharp shards; tempered glass cubes; falling glitter

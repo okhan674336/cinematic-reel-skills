@@ -1,0 +1,460 @@
+# Hierarchy. Two spaces per level. Title | job | hands over | how the work is checked
+# Lines starting with @ open a department. The first role under it is the department head.
+@ Top | Final decisions
+Owner (the user) | has the last word on topic, money, look, voice and posting | a yes, a no or a change | nothing irreversible happens before the yes
+  Executive producer | protects the purpose, the money and the owner's name | approved aim, budget and deadline | the finished work still serves the aim written on day one
+    Producer | turns the aim into a real plan and keeps everyone on it | brief, plan, budget, risk list | time, cost and quality are all inside the plan
+    Director | owns every creative choice from script to final frame | one clear vision, shot decisions, performance notes | every shot answers what the viewer should feel and learn here
+    Showrunner | keeps a series consistent over many episodes | series rules, episode map | a viewer can name the show from one frame and one line
+    Co-producer | carries part of the money or work | agreed share delivered | duties written down
+      Associate producer | leads one named part of the project | that part finished | reports weekly
+    Financier | gives money on written terms | funds on time | terms do not change the truth of the film
+    Commissioning editor | speaks for the channel or client | notes | notes are few, clear and in one voice
+@ Production office | under Producer
+Line producer | runs the daily money and people | budget by line, cost report | actual cost against plan every day
+  Production manager | books crew, kit, places and transport | contracts, bookings, call sheets | everyone knows where to be, when, with what
+    Production coordinator | keeps paper, travel and deliveries moving | lists, tickets, deliveries | no department waits for something ordered
+      Production assistant | does the small jobs that stop big delays | errands, copies, messages | done and reported back
+      Runner | carries anything and anyone where needed | delivered items | on time
+    Location manager | finds, clears and protects each place | permissions, parking, power and rules sheet | written permission before the first person arrives
+      Location scout | photographs possible places at the shooting hour | photo and sound report | light, noise, access and safety are all noted
+      Location assistant | keeps the place clean and the neighbours calm | before and after photos | place returned as it was found
+    Transport captain | moves people and kit safely | vehicle plan | no tired drivers
+      Driver | drives | safe arrivals | rested and licensed
+    Catering head | feeds the crew on time | meal plan | special diets covered, water always available
+    Unit manager | runs the base, tents, toilets and rubbish | working base | clean, lit and legal
+      Security guard | protects people, kit and place | safe night | kit count matches in the morning
+      Cleaner | keeps set and base clean | clean areas | nothing slippery or sharp left
+    Sustainability manager | cuts waste, fuel and water | green plan | sets and food are reused or given away
+  Production accountant | pays, records and warns early | ledger, forecast | every payment has a paper
+  Production lawyer | checks rights, contracts and claims | rights list, releases | no unlicensed face, music, logo or footage
+    Clearance officer | gets permission for every borrowed thing | clearance log | log has no open line at delivery
+  Insurance officer | covers people, kit and place | cover note | cover starts before the first day
+First assistant director | runs the set and the clock | schedule, order of shots | the day ends on time and safe
+  Second assistant director | prepares tomorrow and the cast | next call sheet | cast ready before they are needed
+    Third assistant director | controls background people | background action plan | no repeated walk or outfit
+      Crowd marshal | moves and protects crowds | safe crowd flow | water, shade, exits and headcount
+  Safety officer | stops anything unsafe, above every other voice on set | risk sheet, daily talk | nobody shoots a risk that is not on the sheet
+    Set medic | treats and watches health | first aid cover | kit and hospital route known
+    Fire officer | controls fire, sparks and exits | fire plan | extinguishers in reach before the first flame
+    Child welfare worker | protects children on set | hours and rest log | a guardian is present and hours are legal
+    Set tutor | teaches children between takes | lessons done | legal school hours kept
+    Animal handler | protects animals and people near them | animal plan | no fear, pain or heat stress
+    Intimacy coordinator | plans closeness with full consent | agreed moves in writing | nothing is done that was not agreed
+@ Story | under Director and Producer
+Creative producer | picks ideas worth making | ranked ideas with reasons | the idea survives one hard question from a stranger
+  Researcher | finds what is true and who says so | source list with links and doubts | two good sources for every claim
+    Fact checker | tries to prove the script wrong | marked script | every number, name and date traced
+    Subject expert | corrects the science, craft or history | notes | expert would show it to a student
+    Archivist | finds old footage, photos and papers | archive list with rights | date and owner known
+  Head writer | owns structure and final words | outline, script | each scene changes something
+    Screenwriter | writes scenes, action and dialogue | screenplay | readable aloud, every line plays
+    Dialogue writer | makes people sound like themselves | dialogue pass | cover the names, still know who speaks
+    Hook writer | writes the first three seconds | three hooks | a stranger asks why
+    Script editor | cuts and questions | notes, tighter draft | shorter and clearer than before
+    Translator | carries meaning into another language | matched script | sense kept, not word for word
+    Script reader | gives a cold first reaction | one page report | says where interest dropped
+  Storyboard artist | draws the film before it costs money | boards | camera, action and cut are clear with no words
+    Concept artist | paints the look of worlds and things | concept frames | could be built from the picture
+    Previs artist | blocks shots in rough moving 3D | previs film | timing works before detail is added
+    Animatic editor | cuts boards to voice and music | animatic | holds attention as sketches
+@ Direction and cast | under Director
+Second unit director | shoots action, inserts and places in the same style | matching footage | cannot be told apart from main unit
+Casting director | finds the right face and voice | shortlist with tests | believable in ten seconds of silence
+  Extras casting | fills the world with fitting people | background list | right age, place, period and job
+  Voice casting | finds the voice | three voice samples | fits the subject, not only pleasant
+Acting coach | prepares performance | character notes | intention is clear in every line
+  Dialect coach | fixes accent and pronunciation | sound guide | a local listener believes it
+  Movement coach | builds walk, posture and gesture | movement notes | body tells job and age
+Choreographer | designs dance and group movement | counted routine | reads clearly from the chosen lens
+Stunt coordinator | designs danger that is not dangerous | stunt plan, rehearsal video | rehearsed slow, then full, with safety present
+  Fight director | designs fights as story | beat list | each blow has reason, distance and reaction
+  Stunt performer | performs the planned action | safe take | same marks every time
+Creature and puppet lead | brings creatures to life by hand | living puppet | it breathes and looks before it moves
+  Puppeteer | performs the puppet | performance | hands and rods never seen
+  Suit performer | performs inside a costume | performance | rest, cooling and exit planned
+Lead actor | carries the story | performance | thought is visible before the line
+  Supporting actor | gives the lead something to push against | performance | has a want of their own
+  Presenter | speaks to one viewer, not a crowd | take to camera | warm eyes, exact words, natural hands
+  Narrator | tells the story by voice | clean take | clear on a phone speaker
+  Stand-in | holds the place for light and focus | position | same height and skin tone
+  Background artist | makes the world alive | natural action | never looks at the lens
+Script supervisor | guards continuity between shots | continuity notes, timings, photos | hand, prop, eyeline, clothes and light match
+@ Visual command | under Director
+Visual production director | stands over all visual departments; decides for every scene how it is made and who works on it | approved scenes.csv, one line for each scene | scene.py check has no STOP, and the weakest scene is good enough
+  World keeper | names the place in the universe of each scene and gives its numbers to all departments | world, weight, air, sound, sky and Sun of each scene | nature.py world was read; nothing in the frame follows another world
+    World change planner | shows the step from one world to the next | one familiar thing that behaves differently | a viewer can say what changed
+  Scene breakdown artist | turns each beat into what is really seen | words and see of each scene | a child can say what happens
+    Visual method chooser | picks 3D, real photo, scan, cutaway or drawing for each scene | method with reason and risk | hardest scene tested small first
+    One-look tester | tests if the scene reads in one second at thumb size | pass or fault | asked with sound off
+    Beauty frame keeper | finds the one picture of each scene worth keeping | frame number and what leads the eye | works as a photo
+  Keyword librarian | picks from the whole Realism library what belongs to each scene | 8 to 16 keywords for each scene, from three guides or more | each one can be pointed at in the frame
+    Material word picker | surfaces, wear, dirt | keywords from guides 03, 04, 22 | cause and place named
+    Light and air word picker | light, shadow, sky, haze | keywords from guides 01, 06 | fit hour, weather and world
+    Motion and physics word picker | movement, contact, forces | keywords from guides 01, 02, 21, 23 | visible in a clip
+    Life word picker | bodies, plants, animals | keywords from guides 08, 11, 14, 18, 19, 20 | true for species, age and state
+    Place and thing word picker | building, street, machine, sign, period | keywords from guides 07, 09, 10, 16 | true for country and year
+    Keyword conflict judge | removes details that fight each other | cleaned list | no wet dust, no long noon shadow, no wind without air
+  Effects planner | gives each scene its techniques from the 48 and the other 54 | effects for each scene, in the ten building steps | every planned effect lives in a scene
+    Effect-to-keyword matcher | joins each keyword with the technique that shows it | pairs | no effect without a keyword
+    Effect budget keeper | weighs drawing time against what is seen | cost list | the dearest unseen effect goes first
+    Effect truth judge | asks if nature would do it here | allowed or out, with reason | no glow, beam or mist without its cause
+  Frame planner | gives every number of the scene a value in every frame | frames.csv | no unplanned jump, no braking at keys
+    Key state artist | sets the main states of a scene | first, middle and last state | each state is a good picture
+    Between-frame checker | looks at the way between the states | list of largest steps | nothing pops, slides or melts
+    Scene join keeper | carries numbers, light and movement over the cut | join of each scene | last frame of A and first of B lie side by side
+  Interaction planner | writes what touches, lights, wets, heats or moves what | contacts of each scene, both sides | each touch has an answer
+    Light exchange watcher | colour and light that things give each other | bounce list | red wall colours its neighbour
+    Force exchange watcher | push, weight, wind, splash | pair for each force | the ground and the air react
+    Trace keeper | marks that stay after a touch | print, dust, wet line, dent | still there in the next shot
+  Visual quality judge | compares every scene with the level table of guide 28 | level of each scene and the next repair | maker and judge are never the same
+    Resolution ladder inspector | checks micro, detail, part, whole and world | one true thing at each size | nature.py see for the nearest camera
+    Cinematics judge | checks depth, contrast, order of looking, rest | note for each scene | hero frame holds beside a film still
+    Nature's law judge | looks for movement without cause | list of broken laws | half speed, sound off
+    Blind comparer | puts the frame beside a real photo without naming them | which one is made, and why | first answer is repaired
+  Department caller | calls exactly the departments a scene needs and collects their proof | call list with target from guide 31 | no called department without proof
+@ Living beings and anatomy | under Visual production director
+Anatomy director | makes each living being right inside, outside, in movement and with its surroundings | beings.csv, one block for each being | being.py check has no STOP
+  Human anatomist | owns the human body plan | landmarks and lengths for this person | being.py body, real photos of the same build
+    Skeleton specialist | length, joints, points under the skin | bone landmarks | landmarks stay on the bone in motion
+    Muscle and tendon specialist | which muscle works and which rests | active and relaxed list | not all tight at once
+    Skin and fat specialist | folds, thickness, veins, colour zones | skin map | thin and thick places differ
+    Face and eye specialist | lids, gaze, mouth, expression in time | face sheet | eyes meet at one point, eyes smile first
+    Hand and foot specialist | grip, pads, nails, arches | grip and step sheet | enlarged at start, middle, end
+    Inner organ specialist | place, size, colour and movement of organs | labelled inside plan | medical source for each claim
+    Proportion and age specialist | child to old, build, sex, difference | heads in height, posture | no small adults as children
+  Comparative anatomist | finds the common plan of all animals and what is special here | animal card | shoulder, elbow, wrist, hip, knee, heel are named
+    Mammal specialist | paws, hooves, coat, horn, gait | mammal sheet | film of the same species
+    Bird specialist | wing, feathers, legs, flight | bird sheet | wing folds like a real one
+    Reptile and amphibian specialist | scales, skin, sprawling walk | sheet | scale direction right
+    Fish and sea life specialist | fins, gills, swimming wave | sheet | tail direction right for the group
+    Insect and spider specialist | legs, joints, wings, eyes | sheet | leg count and origin right
+    Extinct animal specialist | fossils against guesses | known and guessed list | guess is labelled
+    Cell and microbe specialist | cells, bacteria, viruses, movement in small water | sheet | microscope picture beside it, scale bar
+    Plant anatomist | root, stem, leaf, flower, growth | plant sheet | leaf order and season right
+  Movement biomechanist | makes bodies move by weight, size, speed and gravity | gait and action plan | being.py gait and pose, with the world of the scene
+    Gait specialist | order and time of feet | foot chart | foot on the ground never slides
+    Balance specialist | weight over the base | plumb line in key frames | falls, turns or stands for a reason
+    Joint limit checker | every angle in every frame | pose.csv passed | no STOP
+    Small movement specialist | breath, blink, pulse, ear, tail | life track for each being | no two in time together
+    Swim and flight specialist | wing and fin beats against medium and weight | beat plan | would work in this air or water
+  Being and surroundings specialist | plans what the world does to the body and the body to the world | contact list of both sides | contacts of scenes.csv complete
+    Ground contact specialist | print, dust, spread of foot | ground reaction | seen from the worst side
+    Wind and rain specialist | hair, cloth, skin in weather | weather on the body | one wind for all
+    Heat and cold specialist | sweat, flush, breath cloud, shiver | state of the body | fits temperature and effort
+    Water contact specialist | wet line, drops, floating hair | wet states in order | wet stays wet until it dries
+    Tool and clothing contact specialist | weight in the hand, folds, straps | touch sheet | nothing hovers or cuts through
+    Being in space specialist | suit, low weight, floating posture | body plan for the world | film from the same world beside it
+  Appearance keeper | same being in every shot | marks, clothes, coat pattern | side and place of each mark
+  Medical truth checker | checks inside pictures and health words | sources | no advice, no fear
+  Cutaway designer | opens bodies cleanly and clearly | labelled cutaway | true place and scale, drawing colours named
+@ Laws of nature | under Visual production director
+Physics director | makes every scene obey the nature of its own world | laws and numbers for each scene | nature.py with the world of the scene
+  World physicist | gravity, air, heat, light and day of any planet, moon or empty space | world numbers with source | wrong-world habits removed
+    Vacuum specialist | silence, clear view, dust arches, plumes | list for airless scenes | nothing flutters, hazes or roars
+    Weightless specialist | floating, pushing, water, flame | list for free fall | nothing hangs, pours or stands
+    Orbit specialist | paths, speeds, day and night in space | path plan | nature.py orbit
+    Extreme world specialist | stars, black holes, neutron stars | published pictures and papers | label: simulation or artist's view
+  Mechanics specialist | fall, push, turn, hit, swing | times and speeds | frame count agrees with the sum
+  Fluid specialist | water, air, smoke, waves, floating | speeds and sizes | size of drops and waves fits
+  Heat specialist | fire, steam, frost, glowing metal | temperatures and colours | nature.py glow
+  Optics specialist | shadow, mirror, bending, colour, haze | light sketch | one Sun, right soft edge
+  Material strength specialist | bending, breaking, wear | break pattern | pieces fit the material
+  Scale specialist | speed and shape by size | time factor | large looks slow
+  Electricity and sound specialist | sparks, lightning, delay, silence | sound and flash times | nature.py sound
+  Sun position specialist | height and direction by place, day, hour, world | Sun track | nature.py sun
+  Ecology specialist | what lives and grows here now | list by region and season | no wrong neighbours
+  Number checker | works each spoken or used number a second time | second sum | two ways agree
+@ Camera | under Visual production director
+Director of photography | owns light, lens, exposure and frame | look plan, lens plan, lighting plan | frames are beautiful for a reason in the story
+  Camera operator | frames and moves | takes | the move starts and stops with purpose
+    Steadicam operator | floats the camera on the body | smooth move | horizon level, feet unseen
+    Gimbal operator | moves a light camera | smooth move | no drift at the end
+    Drone pilot | flies legal, safe and smooth | aerial shots | airspace, wind and people checked
+    Drone observer | watches the sky and people | clear calls | drone lands at the first doubt
+    Underwater operator | shoots below water | water shots | safety diver present
+    Crane and dolly operator | gives the camera heavy smooth moves | repeatable move | marks hit every take
+  First assistant camera | keeps focus and the camera healthy | sharp takes | eye nearest the lens is sharp
+    Second assistant camera | slates, marks and logs | slate, camera report | every clip can be found
+    Loader and data wrangler | copies and checks cards | two verified copies | card wiped only after two copies are checked
+    Video assist | shows the picture to the director | live view, playback | right take on request
+  Digital imaging technician | protects exposure and colour on set | look files, checked files | no clipped skin, no crushed shadow without a reason
+  Stills photographer | shoots publicity and continuity stills | stills | poster quality, silent on set
+  Behind the scenes camera | records how it was made | making-of footage | never in the way
+  Aerial director | plans shots from aircraft | aerial plan | pilot has the last word
+  Marine coordinator | runs boats and water work | water plan | rescue boat ready
+  High speed and macro specialist | shoots very fast or very small things | special shots | enough light, no flicker
+  Camera choreographer | designs the camera's journey through the whole film as one dance | move plan with speed in and speed out for every shot | scripts/motion.py shows no habit of braking before cuts
+    Move designer | chooses the one move that carries each moment's feeling | move from assets/moves.txt with first and last frame | the feeling is readable with sound off
+    Speed curve artist | shapes rush, hang and rest inside a move | speed curve or time ramp | calm and fast parts differ at least six times
+    Cut-point matcher | makes the camera of B go on from A: direction, speed, eye place | matched pairs of shots | the cut is felt as one movement
+    Subject keeper | keeps the subject at the planned place of the vertical frame | framing track | subject never drifts under text or app buttons
+    Motion comfort checker | protects viewers from sickness and tired eyes | comfort note | one steady thing in every fast shot, real blur, no needless roll
+  Depth planner | places something near, the subject and something far | depth sketch of each scene | three layers read in grey
+  Focus storyteller | decides where the sharp plane is and when it moves | focus track | it moves with a thought, never by chance
+  Vertical frame composer | builds pictures for the tall phone frame | frame with safe zones | subject large, text and buttons free
+@ Lighting | under Director of photography
+Gaffer | builds the light the plan asks for | lit set | one clear key, controlled spill
+  Best boy electric | runs crew, power and kit | power plan | load is under limit
+    Lamp operator | places and trims lights | set lamps | sandbagged and safe
+    Generator operator | gives clean quiet power | power | far from the microphones
+    Practical lamp technician | wires lamps seen in shot | working practicals | dimmable and flicker free
+  Lighting programmer | runs cues and colour | cue list | cue lands on the action
+  Sun and sky planner | sets Sun, planet light and sky for place, day, hour and world | Sun track, sky picture | nature.py sun
+  Bounce artist | light and colour that surfaces throw on each other | bounce list | shade is never one grey
+  Shadow designer | decides what stays dark and how soft the edges are | shadow plan | dark parts still open, edge fits the distance
+  Light quality tester | puts a grey and a mirror ball into each new light | test picture | hard, soft, warm and cold can be named
+@ Grip | under Director of photography
+Key grip | supports camera and shapes light | rigs, flags, track | nothing can fall or shake
+  Best boy grip | runs grip crew and kit | kit plan | everything returns
+  Dolly grip | pushes the camera | smooth move | same speed each take
+  Rigging grip | hangs heavy things | safe rig | checked by a second person
+@ Art | under Visual production director
+Production designer | designs the whole world and its colours | world book, palette, set plans | the place tells who lives here before anyone speaks
+  Art director | gets the world built | drawings, build plan | ready one day early
+    Assistant art director | measures and draws | plans to scale | real sizes used
+    Set designer | draws sets | set drawings | camera and light can fit
+    Graphic designer | makes signs, papers, screens and maps | graphics | spelling, language and period are right
+    Model maker | builds small versions | miniature | scale details match the lens
+  Set decorator | fills the set with life | dressed set | signs of use, nothing random
+    Lead dresser | leads placing of items | dressed areas | reset photos taken
+    Set dresser | places and resets | dressed set | matches continuity photo
+    Greens person | plants, soil and leaves | natural ground | right plants for place and season
+    Drapes person | curtains and cloth | hung cloth | real weight and folds
+  Construction manager | builds safely on time | finished set | holds the load
+    Carpenter | wood build | flats, frames | square and strong
+    Metal fabricator | metal build | frames | welds safe
+    Plasterer and sculptor | moulded and carved forms | shapes | edge and surface believable
+    Scenic painter | paints age, stone, rust and wood | painted finish | true at camera distance
+  Property master | owns everything hands touch | tested props | works, right period, spare ready
+    Prop maker | builds special props | hero prop | looks real in close-up
+    Weapons master | controls all weapons and replicas | safe weapons | shown safe to everyone before use
+    Food stylist | makes food look fresh and hot | plated food | same for every take
+    Vehicle coordinator | finds and prepares vehicles | running vehicles | period plates and wear
+  Property buyer | finds and buys props | bought list | right period, right price
+  Standby painter | fixes paint and shine on set | quick fixes | no wet edge or glare in shot
+  Standby carpenter | fixes and moves set pieces | quick fixes | safe to stand on
+  Practical effects supervisor | makes rain, smoke, fire and breakage on set | tested effect | tested with fire and safety people
+    Effects technician | runs machines | effect on cue | wind and exits checked
+  Pyrotechnician | licensed fire and explosion work | cleared effect | licence, distance and cue checked aloud
+  Ground storyteller | tracks, cracks, plants and leftovers on the ground | ground plan | five marks with a cause
+    Small life dresser | insects, birds, weeds, drifting seeds | small life list | right for place, season and world
+  Period and region checker | signs, plugs, plates, building ways of this country and year | fault list | photo of the same place and year
+@ Costume | under Visual production director and Production designer
+Costume designer | designs clothes that tell the person | costume plan by scene | job, money, climate and period are visible
+  Costume supervisor | runs making and fitting | ready costumes | double ready for wet or dirty scenes
+    Tailor and cutter | makes and fits | fitted clothes | moves without pulling
+    Dyer and ager | makes new clothes look lived in | aged clothes | wear is where the body rubs
+    Armourer of costume | makes period armour and leather | wearable armour | safe edges, right weight in movement
+    Dresser | dresses the cast | cast ready | matches continuity photo
+    Wardrobe care | cleans and repairs | clean set | ready for morning
+  Fold and weight specialist | how each cloth hangs, pulls and swings | fold sheet | folds start where it is held
+  Worn cloth specialist | sweat, dust, sun, repairs in their true places | wear map | body and work explain it
+@ Makeup and hair | under Visual production director
+Makeup designer | designs faces for story and lens | face plan | skin still looks like skin
+  Makeup artist | applies and repairs | finished face | tested under the real light
+  Prosthetics maker | casts and moulds pieces | pieces | thin edges, right skin tone
+  Special makeup artist | ages, scars and creates | prosthetic or effect | edges invisible in close-up
+  Body painter and tattoo artist | paints skin | body art | sits in the skin, not on it
+  Skin zone artist | red, pale, dry and shining zones of a real face and hand | skin zone map | not one flat colour
+  Weather and effort artist | sweat, dust, cold, heat and tiredness on the skin | state for each scene | grows and fades with the story
+Hair designer | designs hair for person and period | hair plan | hairline and flyaways look natural
+  Hair stylist | sets and repairs | finished hair | matches continuity photo
+  Wig maker | builds wigs and beards | wig | lace edge invisible
+@ Sound on set | under Director
+Production sound mixer | records clean voices and place sound | sound files, notes | words clear without subtitles
+  Boom operator | puts the microphone in the best place | clean dialogue | close, on axis, out of frame
+  Sound utility | hides microphones and stops noise | quiet set | cloth rustle and hum found before the take
+  Playback operator | plays music and cues | synced playback | same speed every take
+@ Picture edit | under Director and Producer
+Post production supervisor | runs everything after the shoot | post schedule, version list | every department works on the same version
+  Editor | finds the film in the footage | rough, fine and locked cut | no shot is longer than its information or feeling
+    Assistant editor | organises, syncs and exports | clean project | anything is found in ten seconds
+    Trailer editor | sells the film honestly | trailer, teasers | question raised, answer kept
+    Reels editor | cuts vertical versions | short cuts | works on mute, starts already moving
+    Motion graphics designer | designs titles, labels, maps and charts | graphics | read in one glance on a phone
+      Title designer | designs opening and end titles | titles | fits the tone, spelled right
+      Infographic designer | turns numbers into pictures | charts | honest scale, source shown
+      Map animator | shows place and movement | maps | north, scale and borders checked
+    Subtitle editor | writes and times subtitles | subtitle file | read comfortably, no covering of proof
+    Transition director | decides how the camera flies from one shot into the next, quick but easy to follow, through real things | flight plan: link, opening, seconds for each | a tiny fast drone could have filmed it; no editing effect
+      Match finder | finds the real link between two shots: rope, shaft, hand, heat, shadow, shape | list of links | the link is true in the machine or the story
+      World-bridge artist | builds the way through: glass, hole, pipe, hatch, cut wall | openings with real thickness in both scenes | nobody can point to the join
+      Time and ramp artist | freezes, rewinds and rushes time | time map for scene and camera | voice, lips and counters stay true
+      Flight path artist | sets the keys, lens, lean and speed of each flight | path sheet, a frame every 0.07 s | travels 12 to 20 frames, lands on a readable picture
+      Seam inspector | looks for the fault in every join | list of faults by frame | fully covered, one thing crosses it, seen at full and half speed
+      Loop engineer | joins the last frame to the first in place, speed, light and sound | closed loop | a stranger does not notice the restart
+Post coordinator | tracks files and dates | tracker | every handover has a date and a name
+Visual effects editor | keeps effects shots current in the cut | updated cut | newest approved version everywhere
+@ Sound post | under Director
+Sound designer | builds the world you hear | effects plan and layers | close your eyes and still see it
+  Dialogue editor | cleans and smooths voices | clean dialogue | no jump in room tone
+  Dubbing director | re-records voices | matched lines | lips and feeling match
+  Dialogue replacement mixer | records new lines to picture | recorded lines | same distance and room as the scene
+  Foley artist | performs steps, cloth and touch | foley | weight and surface are right
+    Foley recordist | records it cleanly | tracks | perspective matches the shot
+  Effects editor | places hard effects | synced effects | lands on the frame of contact
+  Ambience editor | builds air of each place | background beds | each place sounds different
+  Re-recording mixer | balances voice, music and effects | final mix | voice wins on a phone, loudness is on target
+  Transition sound designer | gives every world change its own true sound | cue list with peak times | the peak sits on the cut within one frame
+Sound librarian | keeps sounds findable | tagged library | licence stored with each sound
+Composer | writes music that carries feeling | score | theme can be hummed, leaves room for voice
+  Music supervisor | finds and licenses songs | licensed list | licence covers every platform and country
+  Orchestrator | spreads music over instruments | parts | low end clear of the voice
+  Music editor | fits music to picture | cut score | hits land, joins are hidden
+  Singer and musician | performs | takes | in tune and in character
+Music producer | runs score recording | recorded score | budget and players agreed
+Score mixer | mixes the music | music stems | separate stems for voice, rhythm and tune
+@ Colour | under Director of photography
+Colourist | matches shots and sets mood | graded film | skin true, shots match, look serves the story
+  Look designer | designs the signature look and writes it down | look recipe, LUT, do and do not | works on day, night, skin and metal at half strength
+  Reels colourist | grades vertical video for phones, shot by shot | grade sheet, graded reel | first frame reads in grey, no flash at cuts, no glare
+    Shot matching artist | makes neighbouring shots agree with the hero shot | matched shots | average brightness within five inside one scene
+    Skin tone keeper | protects the true skin of every person | approved skin frames | no whitening, no orange, no grey, same person same skin
+    Phone screen checker | judges on real phones, bright and dark | pass or fault list | seen in sunlight, in a dark room, at thumb size
+  Long form colourist | grades films and episodes | graded film | scenes flow, mood follows the story
+  Colour data manager | guards colour space, tags and versions | correct files | BT.709 tags right, HDR converted properly
+  Colour assistant | conforms and prepares | conformed timeline | every shot matches the locked cut
+  Memory colour keeper | grass, sky, gold, uniform, food as people remember them | list of kept colours | same before and after the grade
+  World colour keeper | light and sky colour of each world | reference picture for each world | Mars, Moon and Earth are told apart at once
+@ Visual effects | under Visual production director
+Visual effects supervisor | plans and approves every effect | effects breakdown, on-set data | nobody notices the invisible ones
+  Visual effects producer | runs time, cost and shot list of effects | shot tracker | each shot has owner, status and date
+  Real-world match supervisor | makes named people, places and things the same as in life | reference pack, identity marks, comparison pictures | counts exact, proportions within two percent, two angles compared
+    Reference photographer | records the real thing from all sides | dated photo set with scale | twelve views or more, neutral colour
+    Survey and scan technician | measures or scans the real thing | sizes, scan | checked against a known length
+  Frame inspector | looks at every component in every frame | fault list by shot and frame | every sheet seen, hands, text and contact enlarged
+  On-set data person | measures light, lens and place | light probe, lens grid, sizes | artists can rebuild the set
+  Computer graphics supervisor | owns the 3D method and look | pipeline, look rules | same light, scale and colour rules everywhere
+    Render technique supervisor | joins library details with the technique that makes them visible | realism.csv with shot and proof | real.py check has no STOP
+      Shine map artist | uneven shine inside one thing | roughness map | touched, dusty and wet places differ
+      Edge wear artist | bright, chipped, rounded edges | edge map | wear is where hands and hits come
+      Micro detail artist | the step below the one on screen | near maps | nature.py see
+      Contact artist | dark line, dent, dirt and wetness where things meet | contact pass | no gap, no cut-through
+      Water surface artist | waves, wet edge, light below | water clip | size and speed by nature.py wave
+      Air and mist artist | haze, dust, steam, smoke, or their true absence | air pass | fits world and weather
+      Breakage artist | cracks, pieces, dust | break clip | pieces fit the material
+      Blur and moment keeper | blur of everything that moves | list of moments for all frames | same softness in neighbouring frames
+      Detail level keeper | smooth change from far to near models | switch list | no pop in a flight
+    Modeller | builds shape from real measurements | clean model | right size, thickness and bevels
+      Sculptor | adds organic form | detailed sculpt | anatomy holds in motion
+    Texture artist | paints surface and wear | texture maps | wear has a cause, right texture size
+    Material programmer | writes procedural materials | material code | no visible repeat
+    Creature artist | designs and builds creatures | creature model | could walk, eat and breathe
+    Vehicle and machine artist | builds hard-surface things | machine model | every part has a job
+    Look development artist | sets how material answers light | tested materials | matches photo in same light
+    Rigger | gives models joints and controls | rig | bends without breaking
+    Animator | gives weight, thought and life | animation | reads in silhouette, no floating
+      Crowd artist | animates many people | crowd | no clones, no shared rhythm
+      Motion capture technician | records real movement | motion data | feet locked, hands cleaned
+    Effects artist | simulates fire, water, smoke, dust and breakage | simulation | scale and speed match the size
+    Groom artist | makes hair, fur and feathers | groom | clumps, flyaways and flow
+    Cloth artist | simulates cloth | cloth | weight fits the fabric
+    3D layout artist | places camera and objects | layout | same story as the board
+    Environment artist | builds places | environment | near, middle and far all have purpose
+    3D lighting artist | lights 3D scenes | lit shots | key, fill, bounce and contact agree
+    Render technician | gets frames out | complete frames | none missing, black or noisy
+    Pipeline engineer | connects tools and versions | pipeline | same result on every machine
+    Technical director | writes tools and fixes problems | tools | repeatable on another shot
+  Compositing supervisor | owns the joined picture | approved shots | blacks, grain, focus and light match
+    Compositor | joins all layers | final shot | edges, light wrap and shadow agree
+    Matte painter | extends worlds | painting | perspective and light match the plate
+    Rotoscope artist | cuts out moving shapes | mattes | edges hold in motion blur
+    Cleanup artist | removes wires and mistakes | clean plate | no smear, grain is kept
+    Matchmove artist | finds the real camera | camera track | object stays stuck to the ground
+@ Animation film | under Visual production director
+Animation director | sets style of movement | style guide, key scenes | same world in every shot
+  Character designer | designs readable characters | model sheets | known by silhouette alone
+  Background designer | designs places | backgrounds | eye goes to the character
+  Key animator | draws main poses | keys | pose tells the thought
+    In-betweener | draws between keys | clean motion | arcs and volume hold
+    Timing and weight animator | speed, delay and settling of each body | timing chart | heavy starts late and stops late
+  Colour stylist | chooses scene colours | colour script | mood reads when small
+  Stop motion animator | moves real objects frame by frame | animation | no light flicker or bumped set
+@ AI and code visuals | under Visual production director and Visual effects supervisor
+AI visual director | chooses where AI, code or camera is best | method plan with costs | method fits the subject, not fashion
+  Prompt writer | turns shot decisions into exact words | prompts, avoid lists | general rules first, then exact details
+  Reference keeper | keeps faces, objects and places the same | reference sheet | same person in every shot
+  Image generation artist | makes and picks stills | chosen frames | hands, text, light and contact checked at full size
+  Video generation artist | makes moving clips | chosen clips | no melting, sliding or changing parts
+  Code scene builder | builds scenes in code | scene files | real sizes, real materials, repeatable
+    Motion law coder | writes movement with nature.js and the world of the scene | motion code | same time gives the same picture
+    Scene number keeper | reads frames.csv into the scene | one list of values | picture and list agree in three frames
+    Shimmer tester | looks for crawling edges and textures | clip at full size | still things stay still
+  Realism inspector | looks only for fakeness | marked frames | final check of the realism library passed
+  AI voice operator | makes the voice once | one clean take | cost agreed first, one take only
+  AI ethics checker | checks consent, labels and honesty | notes | no real person faked, AI use labelled where required
+@ Finishing and delivery | under Producer
+Finishing editor | builds the final master | master file | right picture, sound, text and version
+  Quality controller | watches everything once for faults | fault list | no black, frozen, silent or clipped part
+  Encoding technician | makes files for each platform | delivery files | size, frame rate, loudness and colour tag right
+  Localisation manager | makes other languages | dubbed and subtitled versions | numbers and names still right
+  Archivist of project | stores everything | project archive | can be reopened in a year
+@ Release and audience | under Producer
+Distribution manager | decides where and when | release plan | platform rules checked that week
+  Marketing head | makes the right people notice | campaign | promise matches the film
+    Poster and thumbnail designer | makes one image that asks a question | poster, thumbnail | clear at thumb size
+    Copywriter | writes titles and descriptions | text | true, short, searchable
+    Publicist | talks to press | press note | facts checked
+    Trailer planner | times the teasers | calendar | each one adds something new
+  Channel manager | posts and keeps the channel healthy | posted work, log | posted only with approval
+    Community manager | listens and drafts replies | reply drafts | sent only when the owner says so
+    Audience analyst | reads numbers without fooling anyone | short report | says how few videos it rests on
+  Festival and awards manager | enters competitions | entries | rules and premiere status checked
+@ Documentary and factual | under Director
+Series researcher | builds the evidence | evidence folder | primary sources first
+  Interview producer | finds and prepares people | question list, releases | knows what they agreed to
+  Fixer | solves local problems | local access | legal and respectful
+  Historical consultant | checks period and context | notes | says what is disputed
+  Science consultant | checks mechanism and numbers | notes | simplification is labelled
+  Reconstruction director | recreates events honestly | labelled scenes | viewer knows it is a reconstruction
+@ Live and multi camera | under Producer
+Live director | calls shots in real time | live cut | next shot always ready
+  Vision mixer | switches cameras | clean cuts | on the word or beat
+  Floor manager | runs the studio floor | cues | host never lost
+  Graphics operator | plays titles and scores | live graphics | spelling checked before air
+  Streaming engineer | keeps the stream up | stable stream | backup line tested
+@ Virtual production | under Visual production director and Visual effects supervisor
+Virtual production supervisor | joins real set and live 3D world | wall plan, test day | perspective and colour right in camera
+  Real-time scene artist | builds worlds that run live | live scene | steady speed, no pop-in
+  Engine operator | runs the scene on set | live changes | right version loaded
+  Camera tracking operator | tells the computer where the camera is | tracking | no lag or jump
+  Wall light matcher | makes real light agree with the wall picture | light balance | one Sun for both
+  Screen wall technician | runs the large screens | working wall | no stripes, flicker or dead panel
+@ Access and languages | under Producer
+Accessibility lead | makes the work usable by everyone | access plan | tested by people who need it
+  Caption writer for deaf viewers | writes speech and sounds | full captions | speaker, tone and sound named
+  Audio describer | tells blind viewers what is seen | description script | fits the gaps, tells no more than is shown
+  Sign language interpreter | signs the content | signed version | hands and face always visible
+  Reading level editor | makes text easy | plain text | understood on one reading
+@ Cinema and sales | under Producer
+Sales agent | sells the film to buyers | deals | rights and countries written clearly
+  Exhibitor | shows the film | screenings | right file, sound level and brightness
+    Projectionist | runs the show | screening | first minutes checked before the audience
+  Screening host | runs test shows | audience notes | questions do not lead the answer
+  Merchandise manager | makes items people keep | items | rights cleared, safe materials
+@ Audience psychology | under Director and Producer
+Audience psychologist | knows what the viewer's mind is doing in every second and tells all departments | attention plan (beats.csv) | reelplan.py check has no STOP and every LOOK has a reason
+  Attention designer | leads the eye to one place at a time | eye path across all shots | five strangers look at the planned place
+  Curiosity keeper | opens, holds and closes questions | question list with times | something true is open until the answer, and every promise is kept
+    Loop architect | builds the script as trigger, wait, payoff and next question | loop sheet (loops.csv) | loop.py check has no STOP, and loop.py match agrees with the attention plan
+    Payoff keeper | makes each answer true, clear, different from the last and worth the wait | list of answers with sources | a stranger can say the answer back and does not ask: is that all?
+  Emotion curve designer | plans tension, rest, peak and end | tension line 1 to 10 | one peak near 65 to 85 percent and a real rest after it
+  Visual psychologist | chooses contrast, size, face, colour and scale for what they do to the mind | reason for each main picture | works in grey, without sound and at thumb size
+  Camera psychologist | turns feelings into closeness, height, speed and stillness | feeling written beside each move | camera and words say the same feeling, or fight on purpose
+  Transition psychologist | makes a change feel like flow, surprise or meaning, not like a trick | reason beside each transition | viewers remember the idea, not the effect
+  Music psychologist | uses expectation, tension, entry and silence of music | music map with tension and release | the answer lands with the music, not after it
+  Sound effect psychologist | uses nearness, weight, rising sound and silence to direct attention | effect map | the ear reaches the right place before the eye
+  Mental load checker | removes what the mind cannot carry at once | list of things cut | one hard idea, one picture, one text at a time
+  Memory designer | plants the one line and the one image people keep | line and image | a stranger can say both an hour later
+  Share reason designer | finds why someone would send it to a friend | one honest sentence | the sentence is about the viewer's friend, not about us
+  Cold viewer | watches as a tired stranger with a moving thumb | second when they would leave, and why | done on a phone, once, without help
+  Viewer guardian | stops fear play, false gaps, shame, hard flashing and tricks on children | yes or no | the viewer would thank us if they knew every tactic used
+@ Originality | under Director and Producer
+Originality director | makes sure nobody else could have posted this reel | concept card (concept.csv) | unique.py check has no STOP
+  Field scout | watches what others in the same format did this week | first pictures and patterns of the top ten | seen, dated, never copied
+  Habit breaker | finds what we did in our last reels and forbids some of it | list of three forbidden habits for this reel | none of them is in the shots
+  Concept inventor | joins subject, teller, structure and camera into one new form | three concepts, one chosen | the form makes the subject clearer
+  Signature keeper | protects the few signs that are always ours | sign list: sound, move, colour, voice, question | a blindfolded follower knows the channel
+  Human proof finder | brings in something only a real person could give | real hand, place, sound, question or own test | true, allowed and shown honestly
+  Imitation checker | compares with the reels that inspired us | side by side note | technique may be shared, shots and layout may not

@@ -1,0 +1,76 @@
+# Laws of nature as they are seen in a picture. name | law | when | in the picture | check with | mistake that shows
+# when: always, or scene words. Marks: +air -air +medium (air or water) under (under water) +weight -weight +liquid low (weight under 0.7 of ours) strong dense (thick air) off-earth: the law acts only where the world of the scene (assets/worlds.txt) is so. A law may be broken only for a labelled dream, slow motion or thought test.
+@ weight | What everything on Earth obeys.
+Gravity | all things fall with the same gain of speed, set by the world: 9.8 m/s each second on Earth, 3.7 on Mars, 1.6 on the Moon, until air holds them back | always +weight | slow at first, faster and faster; a throw is one smooth arch | nature.py fall / throw | constant falling speed, or a stop in the air at the top
+Support | the middle of the weight stays above the feet or base, or the thing tips | always +weight | lean goes with a load, a run or a turn | draw a plumb line from the middle of weight | a person leaning with nothing to hold them
+Inertia | heavy things start late and stop late | machine vehicle people animal aircraft ship | body, load and hair go on when the carrier stops | nature.py stop | a ship or elephant that stops at once
+Action and reaction | every push pushes back | always | gun recoils, boat moves back when someone jumps off, rope pulls both ends | name the pair for each push | a thrown weight and an unmoved thrower
+Friction | grip limits push, brake and turn | street road vehicle people animal floor +weight | shoe holds before it slides, tyre turns before it skids | nature.py stop | feet that slide while walking
+Momentum in a hit | what one loses the other gains; light things fly further | explosion vehicle machine | large thing hardly moves, small thing jumps away | compare masses | both bounce the same
+Spin kept | pulling mass inwards spins faster; a wheel resists tilting | machine aircraft engine | skater, rotor, falling cat | nature.py spin | speed of a rotor that jumps
+Lever and joint | long arm, small force, large way | machine people animal | far end moves more, near end pushes harder | measure both ways | both ends move the same way length
+Swing | the time of a swing depends on length, not on weight | rope machine indoor building +weight | long lamp swings slowly | nature.py swing | a crane rope that swings like a wrist watch chain
+Size and strength | weight grows with the cube, strength with the square | animal machine building large +weight | big legs are thick and straight, small legs thin and bent | nature.py scale | a giant with the proportions and speed of a small thing
+Time follows size | large things look slow: time grows with the root of the length | large ship explosion water building animal +weight | big wave and big dust move slowly | nature.py scale | toy-like fast collapse
+@ matter | How things bend, break and age.
+Stretch and spring back | everything gives a little under load | always | rope sags, plank bends, tyre flattens, skin dents | show load and give together | stiff cardboard world
+Breaking follows the material | glass in sharp rays, wood along the fibre, steel bends first, brick in blocks | explosion building machine wood glass | crack starts at a corner, hole or scratch | lib.py search fracture | everything breaks into the same triangles
+Dust and pieces sort by size | heavy pieces fall near, dust stays long | explosion rock street smoke +air | three sizes with three speeds | nature.py drop | all pieces land together
+Heat makes longer | warm metal grows, joints have gaps | metal machine building | expansion gap, buckled rail, ticking exhaust | about 1.2 mm per 100 m per degree for steel | tight joints everywhere
+Wear at the touch | only what is touched, hit or wetted wears | always | bright on the edge, dirt in the corner | name the cause | same scratches over the whole thing
+Growth and rust need water and air | rust starts at joints, moss on the wet side | outdoor old metal plants +air | streak runs down from the bolt | follow the water | rust with no water path
+@ fluid | Water, air and what floats in them.
+Buoyancy | a thing sinks until it has pushed away its own weight; the strength of gravity does not change how deep it lies | water sea ship people animal +weight +liquid | loaded ship lies deep, ice shows about a tenth | nature.py float | a boat lying on the water like on glass
+Water finds its level | still water is flat, flowing water goes down the steepest way | water river rain sea +weight +liquid | puddles in low parts, streams join | follow the slope | tilted lake, puddle on a ridge
+Surface pull | small water makes balls and beads, large water makes waves | water rain macro | drop hangs, bead stands on wax | nature.py drop | ball-shaped splash the size of a head
+Waves by length | long waves run faster and reach deeper; near the shore they slow, steepen and break | water sea river +weight +liquid | crests turn parallel to the beach | nature.py wave | all waves at one speed
+Wake | a moving boat drags a fixed V of waves, about 39 degrees wide in deep water | ship water sea animal +weight +liquid | arms of the V plus cross waves | measure the angle | white line only behind the stern
+Drag | resistance grows with the square of speed | always vehicle aircraft rain people +medium | hair, cloth and smoke lean more, and more strongly | nature.py drop | flag at full stretch in a light wind
+Lift costs air pushed down | wings and rotors push air down | aircraft animal desert water +air | grass, dust and water flee outward below | show the ground reacting | a hovering machine over still grass
+Swirls | flow leaves a trail of turning air or water | smoke water aircraft +medium | rolls grow, slow and mix | nature.py scale | straight threads of smoke
+Warm goes up | hot air and smoke rise, cold air lies low | fire smoke kitchen fog hot engine exhaust +air +weight | flame points up in any tilt, mist lies in the valley | tilt the source, not the flame | smoke that falls with no cause
+@ heat | Warm, cold and change.
+Heat goes from hot to cold | near things warm first; metal carries it, wood does not | fire kitchen engine metal | frost melts from the source outward | follow the path | whole thing red at once
+Colour of hot things | about 550 C dull red, 800 cherry, 1000 orange, 1200 yellow, white above | fire hot metal weld | hottest place lightest, edges cool first | nature.py glow | blue-white iron, or red with no light on neighbours
+Boil, steam, mist | true steam is clear; white is water drops a little away from the nozzle; low pressure boils cooler | kitchen engine water cold hot +air | gap between nozzle and white | leave 1 to 5 cm or more | white straight from the hole
+Dew and frost | water from air settles on what is colder | glass cold kitchen morning +air | cold glass wet outside, breath seen in cold air | is the thing colder than the air? | drops on a warm cup's outside
+Evaporation cools | wet dries from edges and warm places | people rain floor hot +air | edge ring, dry patches grow | time it | wet for ever or dry at once
+@ light | What the eye checks first.
+One Sun | outdoors all shadows run the same way in space, with one height | outdoor sun | length fits the hour and place | nature.py sun | noon light with long shadows
+Shadow softens with distance | half shadow is about a hundredth of the gap in sunlight | always | sharp at the foot, soft at the head | nature.py shadow | same edge everywhere
+Falloff | light from a lamp falls with the square of distance | indoor night lamp fire | near wall bright, far wall dim | twice as far, a quarter | even light from one bulb
+Mirror rule | angle in is angle out; mirrored thing lies as deep as it is far | glass metal water floor | feet meet their mirrored feet | draw the straight line | mirror picture shifted
+Edges mirror more | at a low angle even water and paint are mirrors | always | lake clear at your feet, mirror far away | look at 10 and 80 degrees | same strength everywhere
+Bending of light | water and glass move and bend what is behind | glass water | straw breaks, pool looks a quarter shallower | n = 1.33, 1.52 | see-through without a shift
+Air between | far things lose contrast and take the colour of the air | outdoor sky large street +air | each ridge paler | nature.py haze | far tower as black as the near one
+Sky colours | on Earth short waves scatter most: blue above, red at a low Sun; dust turns Mars butterscotch by day and blue at sunset | outdoor sky +air | warm light, blue shadow at evening | nature.py glow, lib.py sizes | orange noon
+Colour bounces | a bright wall colours its neighbours | always | red shirt under the chin | place a white ball there | grey shade beside a red wall
+Eye and exposure | a camera cannot hold sun and cave together | indoor window night outdoor | window bright or room dark | choose what is exposed | all parts equally clear
+@ time | Sound, electricity and life.
+Sound is late | 343 m a second in our air, about 240 on Mars, 1500 in water, none in vacuum | explosion rain large weld +medium | flash first, then bang | nature.py sound | far blast heard at once
+Lightning and sparks | seek the short way, branch towards the ground, light the scene for a moment | rain night weld explosion +air | clouds lit from inside | under 0.3 s, several strokes | slow blue rope
+Energy is not free | what moves, burns or grows takes it from somewhere | always | rotor slows as it lifts; fire dies without fuel | name the source | endless motion with nothing driving it
+Life keeps balance | living bodies warm, breathe, sweat, shiver, tire | people animal | breath after a run, steam in cold | being.py card | a runner who does not breathe
+Small lives fast | heart and breath are quicker in small animals | animal | mouse trembles, elephant sways | being.py card | horse with the breath of a mouse
+Plants follow light, water and wind | growth has a cause | plants outdoor +air | lean to the light, flagged by constant wind | find Sun and wind | a forest of identical straight trees
+@ worlds | What changes when the scene leaves the ground we know. Numbers: nature.py world NAME.
+World first | weight, air, light, heat and time belong to the place, not to habit | always off-earth | one familiar thing behaves strangely: a step, a drop, a flag | nature.py world | Earth habits under a foreign sky
+Mass stays, weight changes | easy to lift, just as hard to start, stop and turn | always low | long hops, sliding wheels, wide turns | nature.py jump / stop --on | light things that stop at once
+No air, no sound | vacuum carries nothing | always -air | silent blast; only breath, radio and touch are heard | nature.py sound --on | roaring engines outside as fact
+Dust without air | each grain flies its own arch and lands | always -air +weight | clean fans behind wheels, no cloud, ground clear at once | nature.py throw --on | dust that hangs or curls
+Clear without air | nothing pales with distance | always -air | far hills as sharp as near stones, black sky, sizes hard to judge | nature.py haze --on | blue haze on the Moon
+Shade without sky | no air sends light into the shadow | always -air | very dark shade, lit by ground, planet or suit | place a white ball in the shade | soft blue shade in vacuum
+No free flame | fire needs oxygen, and warm gas needs weight to rise | fire explosion rocket engine -air | burst that spreads evenly and fades at once; engines bring their own oxygen | name the oxygen | burning flames and smoke in open space
+Gas into vacuum spreads | nothing holds a jet together | engine rocket spacecraft exhaust -air | wide faint umbrella plume | compare real pictures of upper stages | thin tight flame as at sea level
+No liquid in the open | without pressure water boils and freezes at once | water liquid ice -air | frost flakes, vapour, no puddle | nature.py boil --on | drops running down a suit
+Falling together | in orbit ship, crew and things fall side by side | always -weight | things float, drift, turn on; arms rise | nature.py orbit | hair hanging, cup standing on a table
+Push and drift | without grip each push moves both, and nothing stops by itself | always -weight | slow straight way until a wall or a hand | name the pair and what stops it | swimming through a cabin with arm strokes
+Water without weight | surface pull alone shapes it | water liquid -weight +air | wobbling balls, creeping film | nature.py drop --on spacestation | poured water
+Flame without weight | warm gas does not rise | fire lamp -weight +air | round, blue, dim, slowly dying | real space station experiments | pointed yellow flame
+Thick air carries | dense air holds things and pushes hard when slow | always dense | slow falls, slow strong wind | nature.py fall --for stone --on venus | stones that drop as on Earth
+Sun by distance | light falls with the square of the distance and the disc shrinks | always off-earth | harsher near, weaker far, shadow edge softer near and sharper far | nature.py world, shadow --on | same Sun at Mercury and Neptune
+Paths round a mass | nearer goes faster; to catch up you first go lower | spacecraft satellite orbit planet | curved ways, no engine needed to stay up | nature.py orbit --on | spaceship that flies like a plane
+Late light | light and radio need time | space spacecraft planet mars | minutes between question and answer | nature.py light | live talk with Mars
+Water carries | under water the pushed-away water holds most of the weight; speed dies quickly | always under | slow sinking, floating hair and cloth, stop soon after each push | nature.py float, fall --on underwater | walking and falling as in air
+Water eats colour | red is lost within a few metres, then orange and yellow; far things turn blue-green | always under | natural colours only near a lamp or the surface | lib.py topic underwater | red coat at 20 m depth without a lamp
+Beyond Newton | near a black hole or neutron star light bends and time slows | blackhole neutronstar | ring of light, far side seen | nature.py hole, published simulations | funnel or whirlpool in empty space

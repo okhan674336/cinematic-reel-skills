@@ -1,0 +1,803 @@
+{
+"general": "Real photograph. One clear main light with a visible reason and soft bounce light in the shadows. All shadows fall the same way. Correct real-world size and proportions, slightly rounded edges that catch light, true surface texture at the right size, uneven shine, uneven and slightly muted colour. Wear only where hands, feet, rain or weather would cause it, dust on top faces, grime in corners. Lived-in surroundings, something nearby for scale, faint haze in the distance. Natural focus falloff, fine film grain, highlights and shadows both keep detail.",
+"avoid": "plastic skin, waxy skin, airbrushed, perfect symmetry, floating object, missing contact shadow, shadows in different directions, repeated texture, wrong scale, oversharpened, HDR halo, glow on everything, blown highlights, crushed blacks, extra fingers, merged bodies, copied faces, gibberish text, empty background, cartoon, CGI look",
+"blocks": [
+[
+"1. General, for everything",
+"Real photograph of SUBJECT in PLACE at TIME OF DAY. One clear main light from one side with a visible reason, soft bounce light in the shadows, tight dark contact shadow and softer cast shadow in the same direction. Correct real-world proportions and scale, slightly rounded edges that catch light, true surface texture at the right size, uneven shine, uneven slightly muted colour. Light wear only where hands, feet, rain or weather would cause it, dust on top faces, grime in corners. Lived-in surroundings, something nearby for scale, faint haze in the distance. 35 mm lens at eye level, natural focus falloff, fine film grain, highlights and shadows both keep detail."
+],
+[
+"2. Add for a material",
+"The MATERIAL shows its true grain or structure at correct size, its own highlight shape, small natural variation in colour, a visible join with the next material, edge wear showing what lies underneath, a few fingerprints or water marks."
+],
+[
+"3. Add for small water",
+"Surface tension is visible, rounded beads of mixed size, bright thin edge where water meets the object, background bent and flipped inside the drops, clear bottom, dark wet patch around it, macro lens with shallow focus."
+],
+[
+"4. Add for large water",
+"Long slow swell with smaller waves and fine ripples on top, thin webs of foam, fine mist instead of large drops, colour deeper with distance, sky reflected at shallow angles, haze at the horizon, a small boat or person for scale."
+],
+[
+"5. Add for a person",
+"Visible pores and fine lines, slightly uneven face, redder nose, cheeks and ears, wet eyes focused on one point with the same light reflected in both, individual brow hairs and flyaway hair, five natural fingers that press on what they hold, clothes with gravity folds, seams and creases, relaxed weight on one leg."
+],
+[
+"6. Add for a crowd",
+"Every person has a different face, height, age, clothing and pose, small groups with uneven gaps, some talking, some looking away, steps out of sync, near people detailed and far people simpler, heads overlapping, one sun direction on everyone, feet joined to the ground by shadow."
+],
+[
+"7. Add for a machine",
+"Every part has a job, full sets of correctly sized bolts, gaskets, hoses with clamps, cables with slack, name plate, casting and machining marks, oil seep at joints with dust stuck to it, heat discolouration, polished moving surfaces, chipped paint showing primer and metal."
+],
+[
+"8. Add for an animal or plant",
+"Living weight on the ground, clumped fur or overlapping feathers or waxy leaves, small damage, dirt where it touches the ground, thin parts glowing in backlight, wet focused eyes, no two leaves or animals the same."
+],
+[
+"9. Add for a historical scene",
+"Only objects, cloth, weapons and buildings from YEAR and REGION, light from sun, fire or oil lamps, handmade uneven surfaces, natural dye colours, dust, animals, mixed rich and poor people, buildings in the condition they had at that time."
+],
+[
+"10. Add for space",
+"One hard sun, sharp shadow edges, very dark shadow side, faint fill from the nearby planet, no haze, no smoke curls, crinkled foil and panel seams, stars not visible beside sunlit surfaces."
+],
+[
+"11. Add for video",
+"Things start slowly, carry weight and settle, cloth and hair follow late, natural motion blur at 24 frames per second, slight handheld movement, near objects shift faster than far ones, no foot sliding, no part changes shape between frames."
+],
+[
+"12. Avoid list",
+"plastic skin, waxy skin, airbrushed, perfect symmetry, floating object, missing contact shadow, shadows in different directions, repeated texture, wrong scale, oversharpened, HDR halo, glow on everything, blown highlights, crushed blacks, extra fingers, merged bodies, copied faces, gibberish text, empty background, cartoon, CGI look"
+]
+],
+"light": [
+"soft window light from the left",
+"low morning sun from the side",
+"hard midday sun",
+"overcast sky light",
+"warm golden hour back light",
+"a single bare bulb above",
+"cool blue hour light with warm lamps",
+"light through dusty air",
+"monsoon cloud light",
+"firelight from below",
+"fluorescent light with a green tint",
+"raking side light"
+],
+"camera": [
+"35 mm lens at eye level",
+"50 mm lens, natural perspective",
+"85 mm lens, shallow focus",
+"100 mm macro, very thin focus",
+"24 mm lens, low angle",
+"135 mm lens, compressed background",
+"handheld documentary photo",
+"medium format photo, fine grain",
+"smartphone photo, slight noise",
+"16 mm film look, soft grain"
+],
+"kinds": {
+"Metal": [
+[
+"cast iron",
+"brushed stainless steel",
+"polished brass",
+"weathered copper",
+"raw mild steel",
+"anodised aluminium",
+"galvanised steel",
+"hammered bronze",
+"chrome-plated steel",
+"blackened wrought iron"
+],
+[
+"fine parallel polishing lines",
+"a rough cast surface",
+"machining rings",
+"a heat tint band near the weld",
+"small dents",
+"a crisp bevel glint",
+"stamped serial numbers",
+"oil film in the recesses"
+],
+[
+"bright scratches at the edges",
+"fingerprints and palm grease",
+"dust stuck to old oil",
+"water spots",
+"a dull film with polished touch points",
+"chips showing primer below",
+"grime around the bolts",
+"faint drag marks"
+]
+],
+"Stone": [
+[
+"grey granite",
+"veined white marble",
+"red sandstone",
+"black basalt",
+"honey limestone",
+"dark slate",
+"yellow Jaisalmer stone",
+"rough concrete"
+],
+[
+"visible crystal grain",
+"soft layer bands",
+"chisel marks",
+"tiny pits and holes",
+"hairline cracks",
+"a broken sharp facet",
+"cloudy patches inside"
+],
+[
+"moss in the joints",
+"a dark rain streak",
+"worn rounded edges",
+"lichen patches",
+"white salt bloom",
+"dust in the carving",
+"a polished step where feet pass",
+"soot on the upper face"
+]
+],
+"Wood": [
+[
+"old teak",
+"raw pine",
+"dark walnut",
+"sheesham",
+"painted mango wood",
+"silvered driftwood",
+"varnished oak",
+"split bamboo"
+],
+[
+"grain following the cut",
+"end grain rings",
+"a knot with a dark halo",
+"open pores",
+"shimmering figure",
+"saw marks",
+"a pegged joint"
+],
+[
+"rubbed edges",
+"a white water ring",
+"small splinters",
+"insect holes",
+"peeling varnish",
+"dust in the cracks",
+"a dark hand-worn area",
+"a long drying crack"
+]
+],
+"Cloth": [
+[
+"washed cotton",
+"raw denim",
+"Banarasi silk",
+"coarse khadi",
+"heavy wool",
+"crushed velvet",
+"sheer chiffon",
+"worn canvas"
+],
+[
+"visible weave",
+"fuzzy lit edges",
+"deep gravity folds",
+"puckered seams",
+"loose threads",
+"sharp fold highlights",
+"colour deepening in the folds"
+],
+[
+"faded fold lines",
+"pilling at the elbow",
+"a damp patch",
+"a frayed hem",
+"dust near the bottom",
+"a small darned hole",
+"creases from packing"
+]
+],
+"Person": [
+[
+"an elderly farmer",
+"a refinery inspector",
+"a young teacher",
+"a street food seller",
+"a middle-aged driver",
+"a tired nurse",
+"a teenage cricketer",
+"a village potter",
+"a temple musician",
+"a tunnel worker"
+],
+[
+"visible pores and fine lines",
+"freckles and one small scar",
+"patchy stubble",
+"flyaway hairs at the temple",
+"a slightly crooked nose",
+"uneven brows",
+"deep smile lines"
+],
+[
+"sweat beads on the forehead",
+"dust on the forearms",
+"a creased collar",
+"dry cracked knuckles",
+"a wet tear line with one catchlight",
+"red ears in back light",
+"tired skin under the eyes",
+"a half smile, gaze off camera"
+]
+],
+"Small water": [
+[
+"dew on a grass blade",
+"rain drops on glass",
+"a glass of water",
+"a street puddle",
+"condensation on a steel tumbler",
+"water poured from a jug",
+"a drop leaving a tap",
+"a lotus leaf with beads"
+],
+[
+"a bright thin edge line",
+"the background flipped inside",
+"a tiny caustic patch below",
+"beads of mixed size",
+"a bent straw or stem",
+"expanding rings"
+],
+[
+"a dark wet patch around it",
+"a trail of tiny droplets",
+"one bubble stuck to the wall",
+"dust floating on top",
+"a faint water mark above",
+"a drip about to fall"
+]
+],
+"Large water": [
+[
+"open ocean",
+"a monsoon river in flood",
+"a rocky coast",
+"a mountain lake",
+"a tall waterfall",
+"a harbour at dusk",
+"a dam spillway",
+"a tropical lagoon"
+],
+[
+"long swell under small waves",
+"dark wind patches",
+"green light through thin crests",
+"broken stretched reflections",
+"a sun glitter path",
+"smooth water before white water"
+],
+[
+"foam webs drifting",
+"fine mist hanging",
+"a tiny boat for scale",
+"a wet dark band on the rocks",
+"driftwood and leaves",
+"haze at the horizon",
+"spray blown off the crests"
+]
+],
+"Machine": [
+[
+"a centrifugal pump",
+"a jet engine on a stand",
+"an old lathe",
+"a diesel generator",
+"a gearbox cut open",
+"a tunnel boring machine",
+"a steam turbine rotor",
+"a tank floor scanner"
+],
+[
+"full rows of true-size bolts",
+"hoses held by clamps",
+"cast part numbers",
+"cables with natural slack",
+"gasket edges at the flanges",
+"warning stickers",
+"cooling fins"
+],
+[
+"oil seep with dust on it",
+"heat-discoloured metal",
+"chipped enamel paint",
+"polished moving faces",
+"a repaired bracket",
+"chalk marks from inspection",
+"grease rings",
+"a rag left on the frame"
+]
+],
+"Animal": [
+[
+"a Bengal tiger",
+"a street dog",
+"a parrot",
+"an Indian elephant",
+"a buffalo in a pond",
+"a king cobra",
+"a camel",
+"a peacock",
+"a honey bee"
+],
+[
+"clumped fur or scales following the body",
+"a wet focused eye",
+"small old scars",
+"muscle moving under the skin",
+"fine hairs lit from behind",
+"asymmetrical markings"
+],
+[
+"mud on the legs",
+"dust in the coat",
+"a torn ear or feather",
+"flies nearby",
+"weight sinking into soft ground",
+"one ear turned to a sound"
+]
+],
+"Food": [
+[
+"a masala dosa",
+"a bowl of dal",
+"a cut mango",
+"hot jalebi",
+"a plate of biryani",
+"fresh bread",
+"milk tea in a clay cup",
+"grilled fish"
+],
+[
+"uneven browning",
+"an oil ring at the edge",
+"steam curling up",
+"a juicy cut face",
+"crisp broken edges",
+"tiny air bubbles",
+"visible grains and seeds"
+],
+[
+"crumbs around the plate",
+"a sauce smear on the rim",
+"a scratched steel plate",
+"a bitten corner",
+"scattered coriander",
+"a wet ring on the table"
+]
+],
+"Place": [
+[
+"an old city lane",
+"a refinery at night",
+"a village courtyard",
+"a railway platform",
+"a workshop floor",
+"a pine forest",
+"a desert camp",
+"a hospital corridor",
+"a fort gateway"
+],
+[
+"layers fading with distance",
+"worn paths on the ground",
+"tangled overhead wires",
+"patched walls",
+"objects half hidden behind others",
+"puddles in low spots",
+"mixed old and new repairs"
+],
+[
+"a parked cycle leaning on a wall",
+"someone walking out of frame",
+"drying clothes",
+"leaves in the corners",
+"a cup left on a ledge",
+"birds on the wire",
+"faded handwritten signs",
+"smoke drifting across"
+]
+]
+},
+"roughness": [
+[
+"Mirror, still water",
+"0.00–0.05"
+],
+[
+"Polished chrome",
+"0.05–0.10"
+],
+[
+"Clear-coated car paint",
+"0.05–0.15"
+],
+[
+"Glazed ceramic",
+"0.10–0.20"
+],
+[
+"Brushed steel",
+"0.30–0.45"
+],
+[
+"Skin",
+"0.35–0.60"
+],
+[
+"Leather",
+"0.45–0.70"
+],
+[
+"Tyre rubber",
+"0.70–0.90"
+],
+[
+"Raw concrete",
+"0.80–0.95"
+],
+[
+"Cotton cloth",
+"0.85–1.00"
+]
+],
+"albedo": [
+[
+"Fresh snow",
+"80–90%"
+],
+[
+"White paint",
+"75–85%"
+],
+[
+"New concrete",
+"40–55%"
+],
+[
+"Desert sand",
+"35–45%"
+],
+[
+"Grass",
+"20–25%"
+],
+[
+"Bare soil",
+"10–25%"
+],
+[
+"Worn asphalt",
+"10–15%"
+],
+[
+"Fresh asphalt",
+"4–5%"
+],
+[
+"Charcoal",
+"about 4%"
+]
+],
+"water": [
+[
+"Reflects, looking straight down",
+"2%"
+],
+[
+"Reflects at a very shallow angle",
+"near 100%"
+],
+[
+"Common raindrop width",
+"1–2 mm"
+],
+[
+"Largest raindrops",
+"5–6 mm"
+],
+[
+"Ripples ruled by surface tension",
+"under 1.7 cm long"
+],
+[
+"Wave breaks when height reaches",
+"1/7 of its length"
+],
+[
+"Beach wave breaks in depth of",
+"1.3 × its height"
+],
+[
+"Speed of a 10 m long deep-water wave",
+"4 m/s"
+],
+[
+"Speed of a 100 m long deep-water wave",
+"12.5 m/s"
+],
+[
+"Ship wake, each side",
+"19.5°"
+],
+[
+"Sea horizon from standing eye height",
+"4.7 km"
+]
+],
+"sizes": [
+[
+"Adult height",
+"1.5–1.8 m"
+],
+[
+"Head height",
+"1/7 to 1/8 of the body"
+],
+[
+"Hand length",
+"17–19 cm"
+],
+[
+"Eyeball",
+"24 mm wide"
+],
+[
+"Iris",
+"12 mm wide"
+],
+[
+"Pupil",
+"2–8 mm wide"
+],
+[
+"Human hair",
+"0.05–0.1 mm thick"
+],
+[
+"Door",
+"2.0–2.1 × 0.8–0.9 m"
+],
+[
+"Room ceiling",
+"2.7–3.0 m"
+],
+[
+"Stair step",
+"15–18 cm high, 25–30 cm deep"
+],
+[
+"Table top height",
+"75 cm"
+],
+[
+"Chair seat height",
+"45 cm"
+],
+[
+"Kitchen counter",
+"85–90 cm"
+],
+[
+"Handrail",
+"90–110 cm"
+],
+[
+"Indian modular brick",
+"19 × 9 × 9 cm"
+],
+[
+"A4 paper",
+"21 × 29.7 cm"
+],
+[
+"200 litre drum",
+"88 × 58 cm"
+],
+[
+"Scaffold pipe",
+"48 mm wide"
+],
+[
+"M20 bolt head",
+"30 mm across flats"
+],
+[
+"Auto rickshaw",
+"2.6 m long, 1.3 m wide"
+],
+[
+"Small car",
+"4.0 m long, 1.5 m high"
+],
+[
+"City bus",
+"12 m long, 2.6 m wide"
+],
+[
+"20 ft container",
+"6.06 × 2.44 × 2.59 m"
+],
+[
+"Indian broad gauge",
+"1.676 m between rails"
+],
+[
+"LHB train coach",
+"23.5 m long"
+],
+[
+"Airbus A320",
+"37.6 m long, 11.8 m high"
+],
+[
+"Boeing 747-400",
+"70.7 m long"
+],
+[
+"Falcon 9 rocket",
+"70 m tall, 3.7 m wide"
+],
+[
+"Tiger with tail",
+"2.5–3 m long"
+],
+[
+"Asian elephant",
+"2.5–3 m at shoulder"
+],
+[
+"Qutub Minar",
+"72.5 m"
+],
+[
+"Taj Mahal",
+"73 m"
+],
+[
+"Gol Gumbaz dome",
+"44 m wide outside"
+],
+[
+"Statue of Unity",
+"182 m, statue only"
+],
+[
+"Burj Khalifa",
+"828 m"
+],
+[
+"Mount Everest",
+"8,849 m"
+]
+],
+"speeds": [
+[
+"Blink",
+"0.1–0.4 s"
+],
+[
+"Resting breath",
+"12–20 a minute"
+],
+[
+"Resting heart",
+"60–100 beats a minute"
+],
+[
+"Walking",
+"1.4 m/s, 2 steps a second"
+],
+[
+"Top sprint",
+"10–12 m/s"
+],
+[
+"Fall from 1 m",
+"0.45 s"
+],
+[
+"Fall from 5 m",
+"1 s"
+],
+[
+"Fall from 20 m",
+"2 s"
+],
+[
+"Fall from 100 m, no air drag",
+"4.5 s"
+],
+[
+"1 m pendulum, full swing",
+"2 s"
+],
+[
+"Raindrop, 2 mm",
+"falls 6.5 m/s"
+],
+[
+"Snowflake",
+"falls 1–1.5 m/s"
+],
+[
+"Car at 60 km/h",
+"16.7 m/s"
+],
+[
+"Train at 320 km/h",
+"89 m/s"
+],
+[
+"Sound in air",
+"343 m/s"
+],
+[
+"Sound of a blast 1 km away",
+"arrives 3 s late"
+],
+[
+"Space station",
+"7.7 km/s, one orbit in 92 min"
+]
+],
+"lights": [
+[
+"Candle flame",
+"1850 K, 13 lumen"
+],
+[
+"Kerosene lamp",
+"1850 K, 50 lumen"
+],
+[
+"Household bulb",
+"2700 K, 800 lumen"
+],
+[
+"Fluorescent tube",
+"2700 K and up, 3000 lumen"
+],
+[
+"Car headlight",
+"5000–6000 K, 3000 lumen"
+],
+[
+"Photo flash",
+"5500 K"
+],
+[
+"Digital display",
+"6500 K, 200 cd/m²"
+],
+[
+"Moon",
+"4100 K, 0.32 lux"
+],
+[
+"Sun",
+"5778 K, 128,000 lux"
+],
+[
+"Clear sky alone",
+"10,000 K, 6000 lux"
+]
+]
+}

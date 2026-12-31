@@ -1,0 +1,79 @@
+{
+ "cinema": true,
+ "ids": [
+  "hook",
+  "meet",
+  "danger",
+  "spring",
+  "proof",
+  "modern",
+  "governor",
+  "jaws",
+  "answer",
+  "loop"
+ ],
+ "lines": [
+  "Isne apni hi LIFT ki RASSI kaat di! KYUN?",
+  "Saal ATHARAH SAU CHAUVAN, New York. Yeh ELISHA OTIS hai. Inka naam aaj bhi lifton par dikhta hai.",
+  "Us zamaane mein rassi tooti, toh lift SEEDHI neeche. Safar KHATARNAAK tha.",
+  "Otis ne upar ek SPRING lagayi. Rassi ka khinchaav gaya, spring KHULI, aur daanton mein ATAK gayi!",
+  "Platform RUK gaya. Aur yeh unhone EK nahi, KAI BAAR dikhaya!",
+  "Ab aaj ki lift KHOLO. Upar aksar CHAAR rassiyan, zaroorat se BAARAH GUNA mazboot.",
+  "Par CHAARON toot jaayein toh? Upar laga GOVERNOR speed naapta hai. Tay speed se PANDRAH percent ya zyada, aur woh LOCK!",
+  "Lock hote hi neeche ke JABDE, steel ki RAIL ko JAKAD lete hain. CHINGAARIYAN... aur lift KHADI!",
+  "Yaani lift ko RASSI nahi, RAIL bachati hai. Par maintenance na ho, toh yeh bhi FAIL ho sakta hai.",
+  "Yeh BHAROSA ek aadmi se shuru hua..."
+ ],
+ "devanagari": [
+  "इसने अपनी ही लिफ़्ट की रस्सी काट दी! क्यों?",
+  "साल अठारह सौ चौवन, न्यू यॉर्क। यह एलाइशा ओटिस है। इनका नाम आज भी लिफ़्टों पर दिखता है।",
+  "उस ज़माने में रस्सी टूटी, तो लिफ़्ट सीधी नीचे। सफ़र ख़तरनाक था।",
+  "ओटिस ने ऊपर एक स्प्रिंग लगाई। रस्सी का खिंचाव गया, स्प्रिंग खुली, और दाँतों में अटक गई!",
+  "प्लेटफ़ॉर्म रुक गया। और यह उन्होंने एक नहीं, कई बार दिखाया!",
+  "अब आज की लिफ़्ट खोलो। ऊपर अक्सर चार रस्सियाँ, ज़रूरत से बारह गुना मज़बूत।",
+  "पर चारों टूट जाएँ तो? ऊपर लगा गवर्नर स्पीड नापता है। तय स्पीड से पंद्रह परसेंट या ज़्यादा, और वह लॉक!",
+  "लॉक होते ही नीचे के जबड़े, स्टील की रेल को जकड़ लेते हैं। चिंगारियाँ… और लिफ़्ट खड़ी!",
+  "यानी लिफ़्ट को रस्सी नहीं, रेल बचाती है। पर मेंटेनेंस न हो, तो यह भी फ़ेल हो सकता है।",
+  "यह भरोसा एक आदमी से शुरू हुआ…"
+ ],
+ "hero": [
+  "LIFT",
+  "RASSI",
+  "KYUN",
+  "ATHARAH",
+  "SAU",
+  "CHAUVAN",
+  "OTIS",
+  "SEEDHI",
+  "SPRING",
+  "ATAK",
+  "KAI",
+  "BAAR",
+  "CHAAR",
+  "BAARAH",
+  "GUNA",
+  "CHAARON",
+  "GOVERNOR",
+  "PANDRAH",
+  "LOCK",
+  "JABDE",
+  "RAIL",
+  "JAKAD",
+  "CHINGAARIYAN",
+  "FAIL"
+ ],
+ "duck": [
+  [
+   "jaws.13",
+   -3
+  ],
+  [
+   "jaws.14",
+   -4
+  ],
+  [
+   "jaws.16",
+   -4
+  ]
+ ]
+}

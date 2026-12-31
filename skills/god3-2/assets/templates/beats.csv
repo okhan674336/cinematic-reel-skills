@@ -1,0 +1,2 @@
+start,end,job,question,tension,new_thing,move,speed_in,speed_out,eye_in,eye_out,transition_out,sound,tactic,sign
+0.0,1.6,hook,open main,6,,dive,hot,hot,0.5 0.42,0.5 0.42,through glass,,moving at frame zero,yes

@@ -1,0 +1,60 @@
+{
+ "ids": [
+  "hook",
+  "meet",
+  "speed",
+  "pull",
+  "test",
+  "catch",
+  "shake",
+  "rule",
+  "answer",
+  "loop"
+ ],
+ "lines": [
+  "Jet engine ka BLADE jaan-boojhkar TODA jaata hai... full speed par! KYUN?",
+  "Yeh LEAP engine hai, jo Airbus mein lagta hai. Aage ATHARAH blade, har ek CHAAR KILO ka.",
+  "Full speed par blade ki nok, SAADHE CHAUDAH SAU kilometre prati ghanta chalti hai. AWAAZ se bhi TEZ!",
+  "Tab yeh blade bahar ki taraf, CHAALEES TON se khinchta hai. Jaise usse bhara hua TRUCK latka ho!",
+  "Toot jaaye toh? Naye design ke test mein, blade ki jad par VISPHOTAK lagate hain. Aur phir... DHAMAAKA!",
+  "Blade case se takraata hai. CARBON FIBRE ka case LACHAKTA hai, par blade ko BAHAR nahi jaane deta.",
+  "Par khatra KHATAM nahi. Ek blade kam, toh pankha BEQAABU hilta hai. Har second PAINSATH JHATKE!",
+  "Phir bhi PANDRAH second tak, na AAG lage, na engine UKHDE.",
+  "Yaani engine ko PAAS hone ke liye, TOOTKAR bhi plane ko BACHANA hota hai.",
+  "Isiliye udaan se pehle, har naye..."
+ ],
+ "devanagari": [
+  "जेट इंजन का ब्लेड जानबूझकर तोड़ा जाता है… फुल स्पीड पर! क्यों?",
+  "यह लीप इंजन है, जो एयरबस में लगता है। आगे अठारह ब्लेड, हर एक चार किलो का।",
+  "फुल स्पीड पर ब्लेड की नोक, साढ़े चौदह सौ किलोमीटर प्रति घंटा चलती है। आवाज़ से भी तेज़!",
+  "तब यह ब्लेड बाहर की तरफ़, चालीस टन से खिंचता है। जैसे उससे भरा हुआ ट्रक लटका हो!",
+  "टूट जाए तो? नए डिज़ाइन के टेस्ट में, ब्लेड की जड़ पर विस्फोटक लगाते हैं। और फिर… धमाका!",
+  "ब्लेड केस से टकराता है। कार्बन फ़ाइबर का केस लचकता है, पर ब्लेड को बाहर नहीं जाने देता।",
+  "पर ख़तरा ख़त्म नहीं। एक ब्लेड कम, तो पंखा बेक़ाबू हिलता है। हर सेकंड पैंसठ झटके!",
+  "फिर भी पंद्रह सेकंड तक, न आग लगे, न इंजन उखड़े।",
+  "यानी इंजन को पास होने के लिए, टूटकर भी प्लेन को बचाना होता है।",
+  "इसीलिए उड़ान से पहले, हर नए…"
+ ],
+ "hero": [
+  "TODA",
+  "ATHARAH",
+  "CHAAR",
+  "KILO",
+  "SAADHE",
+  "CHAUDAH",
+  "SAU",
+  "CHAALEES",
+  "TON",
+  "TRUCK",
+  "VISPHOTAK",
+  "DHAMAAKA",
+  "CARBON",
+  "FIBRE",
+  "PAINSATH",
+  "JHATKE",
+  "PANDRAH",
+  "AAG",
+  "BACHANA",
+  "KYUN"
+ ]
+}

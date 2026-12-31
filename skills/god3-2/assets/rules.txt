@@ -1,0 +1,253 @@
+# Rules as a hierarchy. Two spaces per level. Rule | why | may be broken when | guarded by
+# @ opens a power level. Level 1 beats level 2, and so on. Children are the exact form of the rule above them.
+@ 1 Never break | People, law and truth. No shot is worth these.
+Nobody gets hurt | a film can be made again, a person cannot | never | Safety officer
+  Dangerous action is planned, rehearsed and led by a qualified person | surprise is what injures | never | Stunt coordinator
+  Anyone may stop the work at once | the person who sees it is not always the boss | never | Safety officer
+  Children, animals and crowds have a protector on set | they cannot protect themselves | never | Child welfare worker
+  Viewers are protected too: no hard flashing over three times a second, no dangerous act shown as easy | harm can happen at home | with a clear warning and expert advice only | Quality controller
+Consent comes first | a face, a voice and a story belong to someone | never | Production lawyer
+  No real person's face, voice, words or document is faked | it is a lie about a life | never | AI ethics checker
+  Permission is written before filming, not after | memory changes | open public scenes where local law allows | Clearance officer
+Tell the truth in factual work | one false claim breaks trust in all others | never | Fact checker
+  Every number, name and date has a source or a sum | errors spread faster than corrections | never | Researcher
+  Reconstruction, simulation, slow motion and AI scenes are labelled where a viewer could be misled | a picture is taken as proof | pure fiction | Director
+  Show doubt as doubt | science and history have open questions | never | Fact checker
+Psychology is used to help the viewer, never against them | attention won by a trick is lost with the trust | never | Viewer guardian
+  A gap that is opened is really closed in the same film | a false promise is a lie | a clearly named next part that exists | Curiosity keeper
+  No false danger, shame, fake count or bait for anger | it harms people and the channel | never | Viewer guardian
+  Realistic AI picture, video or voice carries the platform's AI label | platforms hide unlabelled ones, and people have a right to know | clearly drawn or cartoon style, but label if in doubt | Channel manager
+A real name shows the real thing | a named picture is a promise | never | Real-world match supervisor
+  A real person is shown truly, by real pictures, permission or a labelled reconstruction, never by a similar face | a wrong face steals an identity | never | Real-world match supervisor
+Respect rights | music, footage, fonts and characters have owners | with a written licence | Production lawyer
+@ 2 The owner's rules | What the user has decided. They beat craft and taste, not level 1.
+Nothing costly or permanent happens without his yes | it is his money and his name | he has said go ahead for that exact thing | Producer
+  Voice is made once, with his chosen voice, after telling the cost | credits are limited | he asks for another take | AI voice operator
+  Credits left and licence of the voice account are read before he is asked | he said yes to a take the account could not pay for | never | AI voice operator
+  Posting happens only when he asks, only where he names | a post cannot be fully taken back | never | Channel manager
+  A post is finished only when reel, cover and AI label were seen live on every platform he named | Facebook dropped the cover and Instagram never got the reel, and he had to say so | never | Channel manager
+  Finished work is never overwritten | the old version may be better | he asks to delete it | Archivist of project
+His approved look is the starting point | he chose it from real results | he asks for another look | Director
+  Texture matches the real material | his main sign of quality | flat graphic styles he asked for | Look development artist
+  Clear contrast with open shadows, no plain black and no glare that hurts the eyes | his request of 25 December 2026, newer than strong contrast | space, or a black he asked for | Colourist
+  Every environment is filled with fitting scenery | empty backgrounds look unfinished | the emptiness is the point | Production designer
+  People in 3D reels are real human models, not code-made figures | code figures lowered quality before | he agrees after seeing a test | Visual effects supervisor
+  Hands really hold the tool | viewers look at hands | never | Realism inspector
+    Fingers wrap the true shape, the thumb closes, nothing passes through or floats | one wrong finger ruins the shot | never | Frame inspector
+  Every human and animal has the skin, fur or feathers its biology gives it | grey, green or flat skin looks dead at once | paint or illness that the story shows | Skin tone keeper
+  Every outdoor scene has real air: far things paler and softer, soft horizon, solid clouds | without air a scene looks like a model | space | Effects artist
+  Water moves and has real height and reflections | a flat pattern is seen as fake | frozen or still water that is truly flat | Effects artist
+  Nothing seems to go inside something else | it reads as a mistake or a crash | a cutaway that is labelled | Frame inspector
+  Nothing still may flicker from frame to frame | the eye goes to it at once | a real flame or faulty lamp | Frame inspector
+  Places, people and things that exist look the same as in real life | he asked for it for every visual | clearly invented worlds | Real-world match supervisor
+  Every component of every frame is defined and inspected | he asked for it for every visual | never | Frame inspector
+The camera must satisfy, not only record | his request of 26 December 2026 | never in his reels | Camera choreographer
+  Every shot has a chosen move with a feeling, a speed in and a speed out | he said the present movement does not satisfy | a planned locked hold | Move designer
+Transitions are made by the camera itself flying inside the scene, never by editing effects | he called the effects silly and childish on 26 December 2026 | never | Transition director
+  Camera transitions are quick but easy to follow: 12 to 20 frames of travel, a little slower than in god3 | his words of 26 December 2026: god3 looks a little too fast | a turn on the spot 8 to 12 frames; freeze, scale journey or loop up to 32 | Speed curve artist
+  The camera goes through something real: glass, hole, pipe, gap, shadow, or a labelled cutaway | a real way through is believed | never | World-bridge artist
+Every script is built as a chain of story loops: trigger, wait, payoff, next question | he asked for it on 26 December 2026, in god3.1 | never in his reels | Loop architect
+  The next question is open before the last answer is finished | when all is answered, people leave | the last answer, which leads back to the first frame | Loop architect
+  Every answer is true, has a source, and gives at least what its question promised | a weak answer after a big question breaks trust in the next reel | never | Payoff keeper
+  The kind of reward changes and grows up to the main answer | what is fully expected stops feeling like a reward | a short film with one question only | Payoff keeper
+Psychology works in every department: picture, transition, camera, music, effects | his request of 26 December 2026 | never in his reels | Audience psychologist
+The 48 render techniques he listed and the whole Realism library are used together in every reel | his order of 26 December 2026 | never in his reels | Render technique supervisor
+  Each technique is used and proved, or has a true reason why it does not belong to this scene | a list that is not checked is forgotten | never | Render technique supervisor
+  All 48 are planned before the voice and built in before he sees a preview, in the ten steps of guide 24 | he sent the list twice more, because they came in too late | never in his reels | Render technique supervisor
+  Shine, ground shadow and spinning parts are proved in pictures before he sees a preview | on 26 December 2026 he had to find the missing shine and the missing shadow himself | never in his 3D reels | Realism inspector
+  A technique shows a true detail from the library; it is never an effect for itself | the viewer should say real, not nice effect | dream scenes that are labelled | Realism inspector
+A topic is offered with its measured search demand, or with the words: demand not measured | he had to ask for a most searched topic on 26 December 2026 | he names the topic himself | Researcher
+Our reel must not look like the reels others make in the same format | he saw many creators using it | a trend he asks to join | Originality director
+Speak to him in short, plain words | he reads on a phone | he asks for depth | Producer
+A visual command stands above all visual departments and plans every scene down to the frame | his order of 26 December 2026 | never in his reels | Visual production director
+  Once the topic is chosen, every scene gets its method, departments, effects, keywords and laws before anything is built | choices made while building are habits | never in his reels | Visual production director
+    Keywords come from the Realism library, 8 or more for each scene, from at least three guides | one guide gives one-sided truth | never in his reels | Keyword librarian
+      A keyword that cannot be pointed at in the frame is deleted | a list is not a picture | never | Keyword conflict judge
+    Each effect is there for a keyword, and each main keyword has its effect | effects alone are a demo | never | Effect-to-keyword matcher
+    Suggestions of scene.py are read, changed and chosen, never taken over blindly | the tool matches words, it does not see | never | Scene breakdown artist
+  Every frame has planned values | one bad frame breaks many good ones | live footage | Frame planner
+    A number goes on in the next scene where it stopped | jumps are seen | a time cut, written as jump: reason | Scene join keeper
+    Every frame group names one thing to enlarge, until all contacts, beings and keywords were seen near | faults hide where nobody looks | never | Between-frame checker
+  The weakest scene decides, not the best | viewers leave at the weakest | never | Visual quality judge
+    The maker never passes the own work | the eye forgives what the hand made | never | Blind comparer
+Every living being is right inside, outside, in movement and with its surroundings | his order of 26 December 2026 | never in his reels | Anatomy director
+  The body plan comes first: species, age, build, skeleton, joints | skin cannot repair bones | a far dot in a crowd | Human anatomist
+    An animal is built from its card and photos of its own species | one general animal does not exist | an invented creature | Comparative anatomist
+  Movement follows weight, size and gravity | we have watched bodies all our life | a labelled dream | Movement biomechanist
+  Each touch between being and world shows on both sides | one-sided touch looks pasted | never | Being and surroundings specialist
+  What cannot be made believable is shown by real footage, distance or shadow, and he is told | honest limits save trust | never | Anatomy director
+Every phenomenon, being and thing follows the nature of the place where it happens | his order of 26 December 2026: Earth by Earth's rules, space by space's, each planet and moon by its own | a labelled dream or thought test | World keeper
+  Each scene names its world before any number is used | gravity, air, light and time all hang on it | never | World keeper
+    All tools get that world: nature.py --on, being.py --on, on() in nature.js | a forgotten setting means Earth | scene on Earth | World physicist
+  When the world changes inside a reel, the change is seen on one familiar thing | the viewer learns the new rules by eye | a quick list of places | World change planner
+  Unknown worlds are built from stated mass, size and air, and called an assumption | nobody has seen them | never | Extreme world specialist
+Each visual department reaches its target of guide 31 and hands over its proof | his order of 26 December 2026: more effort in every visual department | never in his reels | Department caller
+@ 3 Story | Why the work exists. A beautiful shot that breaks the story is removed.
+One work, one question, one change | two ideas halve each other | anthology or series | Head writer
+  Every scene turns something | no turn means no reason | a short breath after a peak | Script editor
+    Join scenes with but or so | and then has no force | a list format | Script editor
+  Every shot has one job | the eye reads one thing at a time | a deliberate puzzle frame | Director
+    The most important thing has the most contrast | contrast leads the eye | hiding a clue | Director of photography
+Show it before you say it | seeing is believed | the voice must hide or contrast the picture | Director
+  Narration adds what the picture cannot | repeating wastes time | access versions | Narrator
+Start with the strongest honest moment | attention is given, not owed | slow cinema with a patient audience | Hook writer
+  In a reel the first frame already moves and shows the strange thing | thumbs are fast | never in reels | Reels editor
+Raise the cost, then rest | tension needs contrast | never | Editor
+Plant early, pay late | surprise must feel fair | pure absurd comedy | Head writer
+End when the answer lands | extra time drains feeling | a needed quiet last image | Editor
+Something true stays open until the answer | wondering is why people stay | the calm last seconds | Curiosity keeper
+The film has one peak, and rests before and after it | people judge by the peak and the end | a calm portrait film | Emotion curve designer
+The form is chosen for this subject | a form that fits any subject is a template | a series with a fixed frame, with new content each time | Concept inventor
+@ 4 Belief | What makes the viewer accept the picture as real. The realism library lives here.
+Things touch properly | contact is the first place the eye tests | floating is the story | Realism inspector
+  A dark contact shadow sits under every resting object | it glues object to ground | light from below, or a thing really in the air | 3D lighting artist
+  Soft things flatten, weight presses, feet and hands lock | weight is felt | zero gravity | Animator
+  Something passes between them: dirt, water, heat, colour | touch leaves traces | brand new and clean things | Texture artist
+Scale is true | wrong size makes giants into toys | dream or miniature on purpose | Computer graphics supervisor
+  Work in real units | light, blur and physics depend on size | never in 3D | Modeller
+  Texture, drops, flames and speed match the size | they are how we judge size | miniature joke | Look development artist
+  Show something of known size | the eye needs a ruler | mystery first, then reveal | Director
+What exists is measured, not imagined | someone in the audience has seen it | an unnamed, invented thing | Real-world match supervisor
+  Counts, order and side of parts are exact | people count what they know | never | Real-world match supervisor
+  Main proportions stay within two percent | the eye knows familiar shapes | clear cartoon style | Modeller
+  Version, signs and surroundings fit the date and place shown | a wrong year is a wrong place | alternative history | Historical consultant
+  Compare with real photos from two angles | one angle hides wrong depth | only one photo survives, said openly | Real-world match supervisor
+Colour stays true to life | wrong skin or a wrong monument colour breaks belief at once | a clearly styled dream, flashback or graphic | Colourist
+  Real skin is never whitened, and never turned orange or grey by a grade | skin is identity | never | Skin tone keeper
+  Known colours stay known: flag, uniform, monument, gold, grass, sky | viewers carry these colours in memory | a labelled special view, such as thermal | Reels colourist
+Every frame holds | one bad frame breaks many good ones | never | Frame inspector
+  Everything visible is on the component list | unlisted things are unchecked things | live crowds and nature in real footage | Frame inspector
+  Nothing changes number, size, side or pattern between frames without a cause | memory notices | dream logic, on purpose | Script supervisor
+  Hands, text, counts and contacts are enlarged and looked at | faults hide there | never | Frame inspector
+Light has logic | shape, time and place are read from it | theatre or graphic style | Director of photography
+  One main source with a reason | many equal lights look like none | even graphic style | Gaffer
+  Shadows agree with the source | the eye finds liars | many visible sources | 3D lighting artist
+  Light bounces | dead black sides look cut out | space and noir | 3D lighting artist
+Materials answer light differently | that is how we name them | flat style | Look development artist
+  Metal reflects its world and has almost no colour of its own under the reflection | otherwise it is grey plastic | never | Look development artist
+  Reflection grows at the edge of every surface | this is how light works | never | Look development artist
+  Shine changes across one surface | hands, dust and time touch it unevenly | a perfect new product, still slightly | Texture artist
+Nothing is perfect | machines, hands and weather all leave signs | a symbol of the inhuman | Realism inspector
+  Wear has a cause and a place | random dirt looks like a filter | never | Dyer and ager
+  Copies differ | nature and factories both vary | graphic pattern | Set decorator
+  Edges are rounded | no real edge is infinitely sharp | paper-thin cut edges, slightly | Modeller
+Living things are never still | life is small movement | death, shock, a held breath | Animator
+  Eyes lead, body follows | thought comes first | reflex | Animator
+Water behaves by size | surface tension rules small, gravity rules large | never | Effects artist
+Bodies are built from the inside out | shape follows bone, muscle and fat | flat graphic people | Anatomy director
+  Joints bend only their own way and within their range | a wrong bend is felt at once | injury shown with care | Joint limit checker
+    Raising the arm lifts the shoulder; turning the palm crosses two bones | parts move together | never | Skeleton specialist
+  The working muscle shortens, its partner rests | all tight looks like a statue | bodybuilding pose | Muscle and tendon specialist
+  Skin differs from place to place: thin lids, thick soles, red knuckles | one skin over all is plastic | masks and dolls | Skin and fat specialist
+  Eyes meet at one point, and lids follow the look | we read eyes first | daydream, illness shown truly | Face and eye specialist
+  Inside a body, place, side, size and wetness are true, and drawing colours are named | people learn from it | a clearly simplified drawing | Inner organ specialist
+Each creature moves in the way of its size and kind | a mouse and an elephant share no rhythm | comic style | Movement biomechanist
+  A foot on the ground stands still, and its print stays | sliding feet end belief | ice and slip | Gait specialist
+  The weight stands over the base, or the body falls or turns | balance is felt | weightless places | Balance specialist
+  Order of feet, wings and fins comes from film of the species | guesses look like toys | extinct animals, then nearest relatives | Comparative anatomist
+  Nobody breathes, blinks or steps in time with a neighbour | copies are seen in a second | dance, march, rowing | Small movement specialist
+The world answers the being, and the being answers the world | life is exchange | never | Being and surroundings specialist
+  One wind moves hair, cloth, grass, smoke and dust | two winds are two pictures | sheltered corners | Wind and rain specialist
+  Wet, dirty, warm and tired are states that stay and change slowly | memory between shots | a time cut | Water contact specialist
+  Light passes softly through thin living parts and comes back in the eyes | dead matter does not do it | night outline | Light exchange watcher
+Nature's laws hold for everything in the frame at once | one exception wakes the viewer | slow motion for the whole frame, or a labelled thought test | Physics director
+  Speeds, times and shadows of main events are calculated first | feeling is wrong by many times | a tiny side movement | Mechanics specialist
+    The sum uses the gravity and air of the scene's world | the same fall takes 1.4 s here and 3.5 s on the Moon | never | World physicist
+  Without air: no sound outside, haze, flutter, smoke rolls, flame or light beam | nothing is there to carry them | inside a cabin | Vacuum specialist
+  Without weight: nothing hangs, pours, stands or settles | down does not exist | a turning station that makes weight | Weightless specialist
+  Large moves slowly, small moves quickly | time grows with the root of size and falls with gravity | speeded-up film, said openly | Scale specialist
+  Every push has a counter push, every mark a maker, every light a source | causes make worlds | never | Nature's law judge
+  Each phenomenon is built from its cause, not from its look | cause gives the right look in every frame | far background | Physics director
+Truth holds at each distance | the camera will come nearer | a planned soft background | Resolution ladder inspector
+  The next smaller step of detail is ready before the camera arrives | a missing step is a blurred lie | never in a flight to small things | Resolution ladder inspector
+  Micro, detail, part, whole and world each have one true thing | a missing size looks like 3D | very short insert | Resolution ladder inspector
+@ 5 Clarity | The viewer must follow without effort.
+The viewer always knows where to look | confusion is not mystery | short chaos on purpose | Editor
+  Keep to one side of the line between two subjects | left and right must hold | crossing in view, or for shock | Script supervisor
+  Change angle by 30 degrees or change size | smaller changes look like mistakes | jump cuts by style | Editor
+  Put the next subject where the eye already is | saves time and effort | to shake the viewer | Editor
+The new shot already moves in its first frame | movement after the cut is what hides the cut | a planned full stop | Cut-point matcher
+  Movement goes on in the same direction over most cuts | flow is effortless | a shock or an opposite idea | Cut-point matcher
+Hard idea, simple picture and calm camera | the mind carries little at once | confusion is the subject | Mental load checker
+Text is few, large and slow enough | reading steals watching | text is the content | Motion graphics designer
+  One text at a time, away from app buttons and proof | two texts cancel each other | comparison graphics | Motion graphics designer
+  Spelling is right in every script | one error lowers all trust | never | Quality controller
+A reel is graded for a phone | that is where it is seen | cinema or wall screens | Reels colourist
+  The first frame stands out in grey as well as in colour | brightness is read before colour | a dark mystery opening, on purpose | Reels colourist
+  Neighbouring shots of one scene match in the grade | a brightness jump flashes at the cut | a meant change of time, place or shock | Shot matching artist
+  Colours that carry meaning stay the same in the whole reel | red hot and blue cold are information | never | Infographic designer
+  Captions are added after the grade | a look makes white text dirty | text that lives inside the scene | Subtitle editor
+Voice is always understood | meaning rides on it | noise is the drama, with subtitles | Re-recording mixer
+  Music makes room when someone speaks | both live in the same range | sung scenes | Re-recording mixer
+Every name is clear to someone who hears it for the first time | he asked what Cheetah meant; a listener cannot look back | a mystery name that the film soon explains | Script editor
+Works with no sound and with no picture | many people have only one | experimental work | Accessibility lead
+@ 6 Craft | How each department does good work.
+Story craft | good habits save rewrites | with reason | Head writer
+  Enter late, leave early | the middle is the scene | ritual and suspense | Screenwriter
+  Read every line aloud | the ear finds false words | never skip | Script editor
+Camera craft | the camera is a person watching | with reason | Director of photography
+  Move only with a reason, from a good frame to a good frame | aimless moves tire | nervous handheld | Camera operator
+  Choose distance first, lens second | distance makes perspective | tight real rooms | Director of photography
+  The eye nearest the lens is sharp | we look there first | focus tells another story | First assistant camera
+  Protect bright detail | lost white cannot return | a small lamp or sun | Digital imaging technician
+  Three depth layers in most wide shots: near, subject, far | depth is what flat screens lack | graphic or lonely frame | Depth planner
+  Focus moves because a thought moves | focus is attention | deep focus scenes | Focus storyteller
+Do not brake before every cut | each stop lets the viewer leave | silence, end of a chapter | Camera choreographer
+  Fast feels fast only beside calm | the mind gets used to any steady speed | trance or ritual | Speed curve artist
+Travel far in equal shares, not equal metres | then a dive feels steady from large to tiny | short moves | Move designer
+No kind of move more than about a quarter of the shots | habit is boredom | a film built on one move by concept | Camera choreographer
+Movement over 12 pixels a frame has real blur, 12 to 20 moments when flying | without it the picture stutters or shows steps | never | Motion comfort checker
+Light craft | shape before beauty | with reason | Gaffer
+  Build one light at a time | you can see what each does | never skip in learning | Gaffer
+  Light from the far side of the face | shape turns toward camera | flat beauty style | Gaffer
+  Take light away before adding more | darkness gives form | bright comedy | Key grip
+  The Sun is placed by world, place, day and hour, then judged for beauty | people feel a wrong Sun | studio scenes | Sun and sky planner
+  Shadow is designed: what stays hidden until it matters | dark gives shape and question | bright comedy | Shadow designer
+World craft | place tells the person | with reason | Production designer
+  Collect real references before drawing | memory is a cartoon | pure abstract work | Art director
+  Dress in layers: building, work, person, today's mess, years of dirt | life builds that way | new or empty places | Set decorator
+  The ground has its own story: tracks, cracks, plants, leftovers | the ground fills most wide frames | clean laboratory | Ground storyteller
+  Cloth folds start at the point that holds it | cloth is hung, not painted | stiff armour | Fold and weight specialist
+Grade craft | correct, match, protect, then style | with reason | Colourist
+  Grade only a locked cut | open edits are graded twice | a test look on a hero frame | Reels colourist
+  Grade the hero shot first and match the others to it | one true reference keeps the reel together | single shot videos | Shot matching artist
+  Make contrast from shadow and middle tones, not from burnt white | bright patches hurt on a phone | a planned flash, once | Reels colourist
+  Use a look at 40 to 70 percent | full strength hides the scene | short music or dream part | Look designer
+  Never put an unknown LUT on a finished picture | it was made for another camera | after testing on skin, sky and grey | Colour data manager
+  Judge on a real phone, in bright light and in the dark | a good monitor hides problems | never for reels | Phone screen checker
+Performance craft | truth is in effort | with reason | Director
+  Play a want, not a feeling | feelings follow action | dance and mime | Acting coach
+  One note at a time | people can change one thing | emergency | Director
+Edit craft | feeling first | with reason | Editor
+  Cut on thought, look or movement | the cut disappears | a cut meant to be felt | Editor
+  Change the rhythm | sameness is boredom | trance or ritual | Editor
+A flight follows a real link between the two shots: rope, shaft, hand, heat | then it explains the machine | never | Match finder
+  About eight to fourteen camera transitions a minute, the other cuts carry movement or the eye | the voice needs calm shots too | one-shot films | Transition director
+  At a join of two scenes the picture is fully covered on both sides and one thing crosses it | the eye follows what stays | never | Seam inspector
+  Join seen at full and half speed before he sees it | faults live in six frames | never | Seam inspector
+Sound craft | the ear believes before the eye | with reason | Sound designer
+  Every contact makes a sound | silence makes things weightless | space, shock | Foley artist
+  Silence is written, not left over | it marks importance | never | Sound designer
+Sound arrives a little before the picture it announces | the ear is faster and prepares the eye | a jump of surprise | Sound effect psychologist
+Every transition has a true sound with its peak on the cut | sound joins what the eye sees as two | carried cuts, where the place sound goes on | Transition sound designer
+Music enters, thins and stops for a reason in the story | music that never changes is not heard | bed for a calm lesson | Music psychologist
+Effects craft | invisible is best | with reason | Visual effects supervisor
+  Hardest shot first, small and rough | fail early, fail cheap | never skip | Visual effects producer
+  Match black, white, grain, blur and light when joining | joins fail there | collage style | Compositor
+  Measure three real frames before promising a time | guesses are wrong by many times | never | Render technician
+  An effect changes its surroundings: it lights, wets, dusts, warms or pushes | alone it is a sticker | far background | Effects artist
+  Shine differs inside one thing: touched, dusty, wet, worn | even shine is plastic | fresh paint, slightly | Shine map artist
+Delivery craft | the file is the film | with reason | Finishing editor
+  Watch the exact final file from start to end | faults enter at the last step | never | Quality controller
+  Three copies, two kinds, one away | drives die | never | Loader and data wrangler
+@ 7 Style and taste | Free choice, once everything above is safe.
+Choose few style rules and keep them | limits create identity | one big break at the turning point | Director
+  Limit the palette | order reads as beauty | carnival worlds | Production designer
+  Keep few signs always ours, and change everything round them | people must know us, yet not know what comes | a special series | Signature keeper
+  Forbid three of our own last habits in each new reel | habits turn into a template | a planned part two | Habit breaker
+  Limit the lens set | a steady eye feels like one author | mixed media | Director of photography
+  Use the same camera transition at most twice in one reel, the channel's own sign excepted | surprise wears off | a film built on one kind by concept | Transition director
+Break a rule only when you can say why | a mistake and a style look the same without a reason | never | Director
+  Break it once, clearly, at the right moment | a repeated break becomes the new rule | a whole film built on it | Director
+Small beats large | a detail can hold a whole world | spectacle | Director
+Stop when the next change does not help the viewer | polish has no end | never | Producer

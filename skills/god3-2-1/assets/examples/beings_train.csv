@@ -1,0 +1,49 @@
+being,part,answer,shot,details,proof,hint
+driver,true look,yes,"1, 19",train driver; correct finger count,"tmp/q3.jpg and fr 1400 to 1455, joint limits printed by CABS.dg and hand1.py","real photos of this kind, age and build beside the picture, two angles"
+driver,skeleton,yes,19,fourteen finger bones; knuckle arc,"tmp/q3.jpg and fr 1400 to 1455, joint limits printed by CABS.dg and hand1.py","segment lengths and landmarks; body, card or guide 14"
+driver,muscle and fat,yes,19,tendons; chest rise,"tmp/q3.jpg and fr 1400 to 1455, joint limits printed by CABS.dg and hand1.py","which muscle works now, which hangs; what slides under the skin"
+driver,joints,yes,19,joints bend the right way; correct joint bends,"tmp/q3.jpg and fr 1400 to 1455, joint limits printed by CABS.dg and hand1.py","every bend within the limits, no jump; being.py pose"
+driver,cover,yes,19,knuckle wrinkles; finger creases,"tmp/q3.jpg and fr 1400 to 1455, joint limits printed by CABS.dg and hand1.py","skin, fur, feathers, scales: direction, thin and thick places, marks"
+driver,face and eyes,yes,"1, 19",breathing; swallowing,"tmp/q3.jpg and fr 1400 to 1455, joint limits printed by CABS.dg and hand1.py","lids, shine, look, small movements, mood"
+driver,"hands, feet, claws",yes,19,power grip; five fingers,"tmp/q3.jpg and fr 1400 to 1455, joint limits printed by CABS.dg and hand1.py","count, pads, nails, grip or stance"
+driver,weight and balance,yes,19,spine and head balanced; thigh spreads,"tmp/q3.jpg and fr 1400 to 1455, joint limits printed by CABS.dg and hand1.py",plumb line falls in the base; load changes the stance
+driver,main movement,yes,19,finger adjusts; tool angle follows force,"tmp/q3.jpg and fr 1400 to 1455, joint limits printed by CABS.dg and hand1.py","order of feet, wings or fins; speed fits size; being.py gait"
+driver,small life,yes,"1, 19",breathing; pulse in neck,"tmp/q3.jpg and fr 1400 to 1455, joint limits printed by CABS.dg and hand1.py","breath, blink, pulse, ear, tail; two beings never in time together"
+driver,ground touch,out,,,"sits in a closed seat, his feet are under the desk and never seen","no slide, no gap; print, dust, bent grass, contact shadow"
+driver,touch with things and others,yes,19,palm wraps; thumb locks,"tmp/q3.jpg and fr 1400 to 1455, joint limits printed by CABS.dg and hand1.py",both sides give way; weight is carried
+driver,light on the body,yes,19,same light on body and place; soft shadow edge,"tmp/q3.jpg and fr 1400 to 1455, joint limits printed by CABS.dg and hand1.py",same source as the place; thin parts glow; eyes mirror the scene
+driver,"air, water, heat",yes,19,same haze; same wetness,"tmp/q3.jpg and fr 1400 to 1455, joint limits printed by CABS.dg and hand1.py","wind, rain, sweat, breath, wetness fit the place"
+driver,reaction,yes,19,sees; decides; moves,"tmp/q3.jpg and fr 1400 to 1455, joint limits printed by CABS.dg and hand1.py","sees, decides, moves, touches, recovers"
+driver,inside,out,,,no cutaway of the body in this film,"organs, vessels, bone in a cutaway: place, colour, movement, label"
+people of all ages,true look,yes,22,height; build,"fr 1658, 1676: seen small and in passing, not checked close","real photos of this kind, age and build beside the picture, two angles"
+people of all ages,skeleton,yes,22,spine and head balanced; five palm bones,"fr 1658, 1676: seen small and in passing, not checked close","segment lengths and landmarks; body, card or guide 14"
+people of all ages,muscle and fat,yes,22,age mix; posture,"fr 1658, 1676: seen small and in passing, not checked close","which muscle works now, which hangs; what slides under the skin"
+people of all ages,joints,yes,22,joints bend the right way; correct joint bends,"fr 1658, 1676: seen small and in passing, not checked close","every bend within the limits, no jump; being.py pose"
+people of all ages,cover,yes,22,firm skin; first lines,"fr 1658, 1676: seen small and in passing, not checked close","skin, fur, feathers, scales: direction, thin and thick places, marks"
+people of all ages,face and eyes,yes,22,breathing; face shape,"fr 1658, 1676: seen small and in passing, not checked close","lids, shine, look, small movements, mood"
+people of all ages,"hands, feet, claws",yes,22,correct finger count; hands doing something,"fr 1658, 1676: seen small and in passing, not checked close","count, pads, nails, grip or stance"
+people of all ages,weight and balance,yes,22,weight on one leg or both; hip out over the standing foot,"fr 1658, 1676: seen small and in passing, not checked close",plumb line falls in the base; load changes the stance
+people of all ages,main movement,yes,22,heel touch; arms opposite to legs,"fr 1658, 1676: seen small and in passing, not checked close","order of feet, wings or fins; speed fits size; being.py gait"
+people of all ages,small life,yes,22,weight shifts; scratches,"fr 1658, 1676: seen small and in passing, not checked close","breath, blink, pulse, ear, tail; two beings never in time together"
+people of all ages,ground touch,yes,22,contact shadow; people avoiding each other,"fr 1658, 1676: seen small and in passing, not checked close","no slide, no gap; print, dust, bent grass, contact shadow"
+people of all ages,touch with things and others,yes,22,folds point to the grip; bags and trolleys,"fr 1658, 1676: seen small and in passing, not checked close",both sides give way; weight is carried
+people of all ages,light on the body,yes,22,same light on body and place; lid shadow on the ball,"fr 1658, 1676: seen small and in passing, not checked close",same source as the place; thin parts glow; eyes mirror the scene
+people of all ages,"air, water, heat",yes,22,same dust colour; same wind on hair and leaves,"fr 1658, 1676: seen small and in passing, not checked close","wind, rain, sweat, breath, wetness fit the place"
+people of all ages,reaction,yes,22,sees; shifts weight,"fr 1658, 1676: seen small and in passing, not checked close","sees, decides, moves, touches, recovers"
+people of all ages,inside,out,,,no cutaway of the body in this film,"organs, vessels, bone in a cutaway: place, colour, movement, label"
+birch,true look,yes,"1, 3, 4",multi-stemmed; windswept,"fr 230, 1240, test_picture/trees_test2.jpg","real photos of this kind, age and build beside the picture, two angles"
+birch,skeleton,yes,"1, 3",branch taper; random branching,"fr 230, 1240, test_picture/trees_test2.jpg","segment lengths and landmarks; body, card or guide 14"
+birch,muscle and fat,out,,,a tree has no muscle or fat; its wood is covered by the line cover,"which muscle works now, which hangs; what slides under the skin"
+birch,joints,out,,,a tree has no joints; twigs only bend a little,"every bend within the limits, no jump; being.py pose"
+birch,cover,yes,"1, 3",lenticelled; peeling strips,"fr 230, 1240, test_picture/trees_test2.jpg","skin, fur, feathers, scales: direction, thin and thick places, marks"
+birch,face and eyes,out,,,a tree has no face or eyes,"lids, shine, look, small movements, mood"
+birch,"hands, feet, claws",out,,,a tree has no hands or feet; roots are under the snow,"count, pads, nails, grip or stance"
+birch,weight and balance,yes,"1, 3",root flare; growth direction,"fr 230, 1240, test_picture/trees_test2.jpg",plumb line falls in the base; load changes the stance
+birch,main movement,yes,3,sway from twig first then trunk; same wind on hair and leaves,"fr 230, 1240, test_picture/trees_test2.jpg","order of feet, wings or fins; speed fits size; being.py gait"
+birch,small life,out,,,no breath or pulse can be seen on a bare winter tree,"breath, blink, pulse, ear, tail; two beings never in time together"
+birch,ground touch,yes,"1, 3",root flare; dirt where it touches ground,"fr 230, 1240, test_picture/trees_test2.jpg","no slide, no gap; print, dust, bent grass, contact shadow"
+birch,touch with things and others,yes,3,uneven spacing; mixed ages,"fr 230, 1240, test_picture/trees_test2.jpg",both sides give way; weight is carried
+birch,light on the body,yes,"1, 3",same light on body and place; same haze,"fr 230, 1240, test_picture/trees_test2.jpg",same source as the place; thin parts glow; eyes mirror the scene
+birch,"air, water, heat",yes,3,same wetness; same wind on hair and leaves,"fr 230, 1240, test_picture/trees_test2.jpg","wind, rain, sweat, breath, wetness fit the place"
+birch,reaction,out,,,a tree does not decide or react within this film's seconds,"sees, decides, moves, touches, recovers"
+birch,inside,out,,,no cut through a trunk in this film,"organs, vessels, bone in a cutaway: place, colour, movement, label"

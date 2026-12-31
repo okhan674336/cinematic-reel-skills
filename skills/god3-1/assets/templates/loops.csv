@@ -1,0 +1,7 @@
+loop,opens_s,trigger,clues,pays_s,payoff,kind,size,true_because,next,camera,sound
+main,0,,,40,,,9,,,,
+first,3,,,12,,,4,,,,
+second,10,,,22,,,6,,,,
+rest,42,quiet moment,,44,,,,,,,
+last,38,,,52,,,5,,,,
+end,,,,55,,,,,,,

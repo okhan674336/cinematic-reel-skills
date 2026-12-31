@@ -1,0 +1,112 @@
+# Render techniques for realism. name | what it makes real | use it when | how (three.js; RL = assets/kit/realism.js) | good settings | mistake that shows
+# * = the user's own list of 26 December 2026. The third field starts with tags: always, or the scene words that make it compulsory.
+@ surface | What a thing is made of.
+* PBR materials | wood, steel and cloth answer light in their own way | always | MeshStandardMaterial or MeshPhysicalMaterial, metal or not metal, true base colour | base colour 0.03 to 0.85; metalness 0 or 1, between only for dirt | one shine for everything
+* Roughness map | uneven shine from touch, dirt and polish | always | roughnessMap on every near surface | spread at least 0.15 inside one surface | a single roughness number looks like plastic
+* Normal map | pores, grain, scratches that move with light | always | normalMap, normalScale 0.4 to 1 | texture scale in true metres | too strong, or light from the wrong side
+* Procedural textures | dirt, rust, rain marks and colour change that never repeat | always | RL.weather(mat,{dirt,rust,streak,scale}) or patch() with NOISE | two small sizes and one large slow one | noise everywhere with no cause
+* Photoscanned assets | the thousand small truths of a real thing | always | scanned materials and models with a free licence, checked for scale and light baked in | 2K near, 1K far; same light in all | baked shadows that disagree with the scene
+* Displacement mapping | the outline itself becomes rough: stone, soil, waves | rock ground water macro | displacementMap or moved points on a dense mesh | only near the lens; true height in metres | smooth outline round a rough surface
+* Parallax occlusion mapping | deep joints in brick, tiles, grating without geometry | brick wall floor road stone | RL.pom({map,normalMap,height,depth,repeat,light}) | 1 to 6 cm depth, 36 steps | edge of the wall stays flat; swimming at grazing angle
+* Clearcoat flake shader | car, bike and helmet paint with metal grains under lacquer | vehicle paint helmet | RL.flakePaint({color,flake}) | flake 0.4 to 4 mm by distance, coat roughness 0.03 to 0.08 | glitter like a toy
+* Subsurface scattering | light goes into skin, wax, fruit, milk, marble | people animal skin wax fruit marble | RL.skin(mat,{color,thin,light}) or the project's own skin code | soft red edge of shadow, 1 to 5 mm in skin | orange plastic or glowing face
+* Leaf translucency | sunlit leaves glow yellow-green from behind | plants tree forest garden | RL.leaf({map,light,wind}) | back light 2 to 3 times the front colour | all leaves equally bright
+* Alpha mask | cut-out edges: leaf, net, lace, grating, torn paper | plants net fence paper | alphaTest 0.5, same mask in the shadow | mipmaps that keep the cover | grey halo round the edge
+* Alpha-cut foliage | thousands of leaves with true edges at low cost | plants tree forest garden grass | RL.leafTex() + RL.leaf() + RL.cross() | 3 to 4 crossing cards, slight bend | flat cards seen from the side
+Clear coat | lacquer over wood, wet paint, varnish | paint vehicle wood | clearcoat 1, clearcoatRoughness 0.05 | second sharp highlight over a soft one | coat on raw metal
+Anisotropy | brushed steel, hair, records: stretched highlight | metal machine hair | MeshPhysicalMaterial anisotropy 0.5 to 0.9 | along the brushing direction | round highlight on brushed steel
+Sheen | velvet, cloth and dust glow at the edge | cloth people | sheen 0.3 to 1, sheenRoughness 0.5 | colour near the cloth | shine on cotton
+Thin film | oil on water, soap, heated steel: rainbow by angle | oil soap weld | iridescence with thickness 100 to 500 nm | only in patches | rainbow over everything
+Detail map | second small texture near the lens | macro close-up | second normal at 6 to 12 times the scale, fading with distance | seen under 1 m only | blurry surface in a close-up
+Triplanar mapping | texture on any shape with no stretch or seam | rock casting terrain | project along x, y, z and mix by normal | soft mix | seam across a stone
+Decals | labels, stains, bolts, leaks, tyre marks in the right place | machine wall road vehicle | thin planes 1 to 3 mm above, or painted into the map | each has a cause | same stain twice
+Edge wear | bright metal on corners that hands and tools hit | machine tool vehicle | mask from curvature or by hand | only outside corners | wear on every edge
+Wetness | darker, smoother, puddles in low parts | rain wet water ground | RL.wet(mat,{amount}) | puddle roughness 0.03, wet colour half as bright | shiny but not darker
+Dust layer | time lies on top faces | indoor machine old | weather() dirt, more where normal looks up | thin on used parts | dust on moving parts
+Micro scratches | round scratches appear round each highlight | metal glass screen | fine normal and roughness lines | seen only near highlights | scratches as white lines
+Bump | very small relief without a normal map | macro | bumpMap | under 0.5 mm | bump used for large shapes
+Blended materials | moss over stone, paint over rust | old outdoor | mix by height and noise, not by a line | sharp in cracks, soft on faces | airbrushed change
+@ shape | Form, copies and the filled world.
+* Bevel + Subdivision | every real edge catches a line of light; round things are round | always | RoundedBoxGeometry, lathe with small steps, enough segments | 0.3 to 3 mm on small things, 5 to 20 mm on castings | knife edges and corners in a circle
+* Instancing | many bolts, plants, windows in one draw | many repeated crowd plants building | InstancedMesh | each copy differs in turn, size and dirt | clones in a row
+* Instanced foliage | full meadow or forest, each plant different | plants tree forest garden grass | RL.foliage({geometry,material,count,at}) | size 75 to 125%, lean, random turn, gaps | even carpet
+* World dressing | the place has a life: tools, cables, cups, signs, marks | always | list at least eight kinds of things for each place from the library | near, middle and far layers | empty room with one hero
+* Procedural architecture | streets and halls with true storeys, frames, sills, rails | building street city | RL.facade({bays,storeys,lit}) | storey 2.8 to 3.4 m, door 2.1 m | same balcony everywhere, no wear
+* Interior mapping | real rooms behind windows that move as we pass | building window street city night | RL.interior({room,lit,night}) | each room with own light, curtain, back wall | black or painted windows
+* Signed distance fields | liquid metal, joining drops, soft cuts that polygons cannot do | liquid molten drop melt cutaway | RL.sdf({balls,join,env}) | join 0.1 to 0.5 of the radius | used for hard machine parts
+Level of detail | near is rich, far is light | large city forest | swap by distance, hide the change in movement | no visible jump | far things shimmer
+Scatter by rule | stones collect at walls, leaves in corners, grass at posts | outdoor ground street | density from slope, distance, wind side | clusters and gaps | even random points
+Cables and ropes | sag by weight, true thickness, clips | machine building | tube along a hanging curve | sag 2 to 8% | straight lines in the air
+Kitbash parts | believable machine from true standard parts | machine | bolts, flanges, bearings at real sizes | each part has a job | detail with no function
+Cloth folds | cloth hangs from points and has thickness | people cloth curtain | simulated or scanned folds | gravity readable | cloth like cardboard
+Hair cards | hair, fur, brush with soft edges | people animal | many thin alpha cards with lit tips | break up the outline | helmet hair
+@ light | Where light comes from.
+* Key light | one main source gives shape and time of day | always | one strong light with a reason, from the far side of the face or thing | 2 to 4 times the fill | many equal lights
+* Global illumination | light bounces, coloured by what it hits | always | environment light + hemisphere + soft coloured fill near large bright surfaces; path tracer for stills | shadow side at 10 to 35% of the lit side | black or grey dead shadow
+* Emissive lighting | lamps, screens, fire and hot steel light what is near them | lamp screen fire hot night indoor | emissive surface **and** a real light of the same colour beside it | falls off with distance | glowing thing that lights nothing
+* Emissive material | hot metal, LED, tube, lava look like sources | lamp screen fire hot night | emissive colour above 1 before tone mapping | colour by temperature | flat orange paint
+* Volumetric lights | beam of a lamp or window seen in dust | dust hall stage night indoor smoke | soft cone with noise, fades with distance, stops at things | hardly visible at first, then halve it | solid cone of milk
+* God rays | Sun through leaves, windows, clouds | forest window dust morning hall sun | RL.rays() in compose(), Sun behind something | amount 0.4 to 0.9 | rays with no bright source
+* Caustics | dancing light net under water and behind glass | water glass underwater pool | RL.caustics(mat,{level,light}) | sharper in shallow water, fades with depth | net on dry things, or not moving
+* Bioluminescence | sea sparkle, fireflies, jellyfish, deep sea fish | sea-night deep-sea firefly jellyfish fungus | RL.glow({count,at,touch}) lights where touched | blue 470 to 490 nm in the sea, dies in 1 to 2 s | glow on things that do not glow in life
+Image-based light | true sky or room lights everything | always | HDR of a fitting place, turned to match the Sun | same direction as key light | Sun in the sky and shadow disagree
+Rim light | outline apart from a dark ground | night dark people | from behind, thin | less than the key | white line round everything
+Area light | window, tube, softbox: wide soft highlight | indoor studio | RectAreaLight or many small ones | highlight has the window's shape | point highlight from a big window
+Light colour | warm lamp, cool sky, green tube | always | true temperature: candle 1900, bulb 2700, sun 5500, shade 7500 K | one warm, one cool | all lights white
+Light falloff | near bright, far dim | indoor night | decay 2 | large rooms need several lamps | same brightness everywhere
+Flicker of real sources | fire, welding, old tube | fire weld | smooth noise, never in still lamps | under 3 strong flashes a second | still flame or strobe
+@ shadow | What holds things on the ground.
+* Soft shadows | sharp at the foot, wide far away | always | RL.softShadows(size) or many light samples | Sun is half a degree wide; cloudy is very soft | same softness everywhere
+* Ambient occlusion | dark in corners, joints and under things | always | screen AO that fades with distance (14 to 44 m), aoMap for scans | strength 0.5 to 0.8 | dirty outlines, crawling smudges
+* Cascaded shadow maps | sharp shadows near and far in one large place | large street ship landscape city | CSM from three/addons, 3 or 4 steps; or a shadow box that follows the camera | 2048 each, soft change between steps | visible line where the step changes
+Contact shadow | glues each object to its place | always | AO + small near light blocker | darkest at the touch, gone in a few cm | floating things
+Coloured shadow | blue under a clear sky, warm near bricks | outdoor | hemisphere light | shadow never plain black | grey shadow
+Shadow of leaves and grating | pattern tells the place | plants window hall | alpha-cut shadow or real parts | moves with wind | pattern that does not fit the source
+Cloud shadow | large soft change over land and sea | outdoor large | slow noise over the Sun's strength | 100 m and more | moves too fast
+@ reflection | What a surface sees.
+* Dynamic reflections | moving things are seen in metal, glass and water | always | cube camera near the hero part, mirror for flat things, environment for the rest | redraw only when something moves | chrome that shows another place
+* Planar reflection | wet floor, still water, polished stone, table | water wet floor mirror glass | RL.water().mirror(R,scene,camera) | broken by small waves, stronger at low angle | perfect mirror on a rough floor
+* Glass transmission | glass bends and tints what is behind | glass window bottle visor cockpit | RL.glass({thick,tint,ior}) | ior 1.52, tint grows with thickness | flat transparent sheet
+Fresnel | edges reflect more than the middle | always | built into PBR; check that it is not switched off | 4% straight on for non-metal | same reflection at all angles
+Reflection probe | each room mirrors itself | indoor | PMREM from a cube camera in the room | one for each room | outdoor sky in a cellar
+Screen-space reflection | near contact reflection on wet or polished floors | wet floor | SSR pass, fades at the screen edge | with a probe behind it | holes at the border
+Refraction | straw breaks, bottom looks nearer | water glass | bend the lookup by normal and thickness | water 1.33 | nothing moves behind glass
+Dispersion | thin rainbow at thick glass and diamonds | glass lens gem | split red, green, blue slightly | hardly visible | rainbow edges everywhere
+Glints | snow, sand, sea, sequins | snow sand sea | sparkle that changes with angle | few and small | glitter
+@ water | Water in all sizes. Read 05-water.md too.
+* Animated normals | small waves run over the surface | water sea river rain | RL.water(), two layers at different speeds | wave size fits the wind and body | one layer sliding like a carpet
+* Ripple simulation | rings from drops, wheels, feet, boats | rain water puddle drop pond | RL.water({drops:[[x,z,second,power]]}) | rings grow, weaken, cross | rings that never fade
+* Flow maps + mist | river goes round stones, foam lines, spray where it falls | river waterfall drain dam steam | flow in RL.water(), mist with RL.volume() or RL.dust() | faster in the middle, mist only at impact | pattern that stretches or jumps
+Foam | lace, not white paint | sea river waterfall | mask from wave folding and obstacles | thick at the source, threads later | white blobs
+Depth colour | shallow is clear, deep is dark | water sea pool | colour by distance through water | red goes first | one blue everywhere
+Shoreline wetness | dark wet band above the water | water shore | wet() up to the last wave height | dries upward | clean line
+Splash | crown, drops, second drop | water drop | particles with true gravity | size sets the time | drops as big as balls
+Rain | streaks, splashes, drip lines, wet everything | rain | dust() with fast fall + rings + wet() | 5 to 9 m/s | rain with dry ground
+Underwater | blue-green loss, particles, light from above | underwater | caustics + volume + dust | sight 5 to 30 m | clear air under water
+@ air | What fills the space.
+* Atmospheric scattering | blue sky, pale far things, red low Sun | outdoor sky sea landscape | sky from real scattering, each point fades to the bare air behind it | half faded near 3.5 km on a normal day | far things as dark as near ones
+* Volumetric fog | morning fields, valley, hall, sea mist with depth | fog mist morning forest valley hall cold | RL.volume({kind:'fog'}) in compose() | thicker near the ground, slow | grey sheet over the picture
+* Volumetric clouds | heaped clouds with lit tops and flat bases | sky outdoor aircraft | RL.volume({kind:'cloud'}) or the project's baked sky | base flat, shade below | cotton balls
+* Volumetric smoke | rolling smoke with its own shadow | smoke fire exhaust chimney explosion | RL.volume({kind:'smoke'}) in compose() | dense at the source, wide and thin above | flat grey sprites
+* Particle system | dust in light, sparks, snow, rain, insects | always | RL.dust({count,box,speed,size}) | few, small, different; each worked out from time | snow globe
+* Heat haze distortion | air shakes above engine, road, furnace | hot engine fire road desert exhaust | RL.heat() in compose(), only above the hot thing | 2 to 8 pixels | whole picture swims
+Steam | white, fast, gone in a metre | hot kitchen boiler | short-lived volume or particles that vanish | starts a little away from the nozzle | steam like smoke
+Sparks | bright arcs that bounce and cool | weld grind | streaks by speed, gravity, white to red | life 0.2 to 0.8 s | round slow dots
+Fire | bright inside, thin at edge, lights the place | fire | volume with temperature colours + moving light | blue near gas nozzle | orange paint
+Shock wave and dust | ring on the ground, dust lifts, pressure bends light | explosion hit | heat() ring + dust() | sound arrives later with distance | ball of fire for everything
+Light in haze | far lamps get a soft halo | fog night | fog + bloom tied to distance | small | halo in clear air
+@ camera | How a real lens and film see it.
+* Per-object motion blur | wheels, blades and tools blur by their own speed | always | average several moments with machine **and** camera moving | 180 degree shutter; 12 to 20 moments when fast | sharp spinning fan
+* Depth of field | the eye is led, size is felt | always | focus on what matters, blur grows with distance | strong only in close-ups; large things stay sharp | blur that makes a ship look like a toy
+* Filmic tone mapping | bright parts roll off softly, no hard white | always | ACES or similar once, at the very end | no more than 0.6% near white | clipped white, or done twice
+* Bloom + Color Grading | lamps breathe a little; all shots belong together | always | bloom only from above 1.0; grade by guide 16 | bloom under 0.15; look at 40 to 70% | glowing fog over everything
+* Emissive + bloom | a light source feels bright without burning the eye | lamp screen fire hot night | emissive over 1, small bloom, real light beside it | core not plain white | neon for no reason
+* Cinematic finish | grain, soft corners, true black point, one look | always | after grading: fine grain, light vignette, slight lens softness | if you notice it, halve it | filter look
+Lens breathing and focus pull | focus moves on a thought | close-up | change focus over 0.4 to 1 s | small change of field | jumping focus
+Chromatic edge | cheap or wide lens at the border | wide action | under 1 pixel | corners only | red-blue everywhere
+Lens dirt and flare | Sun or lamp hits the glass | sun lamp night | small, tied to the source position | rare | flare as decoration
+Anti-aliasing | no stairs, no crawling lines | always | 4 to 8 samples and jittered moments | thin rails at least 1 pixel | shimmering edges
+Specular anti-aliasing | far metal and water do not sparkle | metal water large | turn small normal detail into roughness with distance | steady in motion | fireflies
+Exposure adaptation | eye opens when we go inside | camera-transition indoor | exposure follows the flight smoothly | 0.3 to 0.6 s | jump at the door
+Dither | no steps in sky and dark walls | sky dark | noise under 1 of 255 before saving | invisible | bands in the sky
+Colour management | what we see is what the phone shows | always | linear work, sRGB out, bt709 tag | textures: colour sRGB, data linear | washed or too dark file
